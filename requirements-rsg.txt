@@ -1,0 +1,36 @@
+# Python packages for the RSG nodes and their model servers.
+# Installed into the RSG venv by install_rsg_dependencies.sh, AFTER PyTorch has been
+# installed from the Jetson wheel index. Do not add torch/torchvision here: the PyPI
+# builds for aarch64 are CPU-only and would replace the CUDA build.
+#
+# Target: Jetson AGX Thor, Ubuntu 24.04, Python 3.12, ROS 2 Jazzy. Versions are lower
+# bounds; the resolved set was checked for aarch64 / Python 3.12.
+
+# --- hard constraints ---------------------------------------------------------------
+numpy>=1.26,<2            # ROS cv_bridge/tf2 extensions are built against the NumPy 1.x ABI
+tenacity<9                # chromadb imports retry_if_exception, removed in tenacity 9
+setuptools<80             # newer setuptools breaks the torch2trt/nanosam source builds
+
+# --- Phase 1 core ---------------------------------------------------------------------
+opencv-python>=4.9,<4.12  # 4.12+ requires NumPy 2
+pillow>=10
+pyyaml>=6
+scipy>=1.11                # works with NumPy 1.26
+requests>=2.31
+openpyxl>=3.0             # preprocessor timing workbook
+
+# --- RAP (CLIP + ChromaDB), also needed for the chroma server CLI ---------------------
+transformers>=4.45
+safetensors>=0.4
+chromadb>=1.0
+
+# --- original SAM backend (phase1.sam.backend: real) and ONNX tooling -----------------
+segment-anything>=1.0
+onnx>=1.16
+
+# --- model downloads, bag conversion, analysis scripts, tests -------------------------
+huggingface_hub>=0.30
+rosbags>=0.10
+pandas>=2.0
+matplotlib>=3.8
+pytest>=8

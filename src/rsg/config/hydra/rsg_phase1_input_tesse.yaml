@@ -1,0 +1,26 @@
+---
+# Hydra ROS input fed by Phase 1 separate RGB-D-semantic topics.                 # Keep this file aligned with rsg_pipeline.yaml.
+input:
+  type: RosInput                                                                                     # Stock Hydra ROS input adapter.
+  tf_verbosity: 1                                                                                    # Concise TF diagnostics.
+  clear_queue_on_fail: true                                                                          # Drop unusable frames rather than integrating them with a bad pose.
+  max_receiver_queue_size: 5                                                                         # Bounded for the same reason as active_window.max_input_queue_size in the dataset config: paired with the non-blocking push in image_receiver.h, caps worst-case shutdown drain time instead of letting it scale with total run length.
+  tf_lookup:
+    wait_duration_s: 0.50                                                                            # Allow rosbag world -> base_link_gt TF to be available at each RGB timestamp.
+    buffer_size_s: 180.0                                                                             # Retain rosbag TF history while Phase 1 asynchronously publishes semantic images.
+    max_tries: 20                                                                                    # Retry a bounded number of TF lookups before rejecting one frame.
+    verbosity: 3                                                                                     # Preserve useful TF diagnostics during validation.
+  inputs:
+    left_cam:
+      receiver:
+        type: ClosedSetImageReceiver                                                                 # Hydra RGB-D + semantic-label receiver.
+        ns: /rsg/hydra                                                                               # Phase 1 output namespace.
+        queue_size: 3                                                                                # Small receiver queue so stale frames do not accumulate.
+        input_separation_s: 0.0                                                                      # No extra separation; the input rate is limited by preprocessing.performance.max_publish_frequency_hz.
+      sensor:
+        type: camera_info                                                                            # Build the camera model from Phase 1 CameraInfo.
+        ns: /rsg/hydra/rgb                                                                           # CameraInfo resolves to /rsg/hydra/rgb/camera_info.
+        min_range: 0.30                                                                              # Match preprocessor depth validity lower bound in metres.
+        max_range: 5.00                                                                              # Matches rsg_pipeline.yaml's depth bounds.
+        extrinsics:
+          type: ros                                                                                  # Obtain base_link_gt -> left_cam from the rosbag TF tree.

@@ -1,0 +1,91 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{Abstract}{ii}{chapter*.1}%
+\contentsline {chapter}{\nonumberline List of Figures}{vi}{chapter*.3}%
+\contentsline {chapter}{\nonumberline List of Tables}{vii}{chapter*.4}%
+\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Motivation}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Relevance}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Goal of the Thesis}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Contributions}{3}{section.1.4}%
+\contentsline {chapter}{\numberline {2}Theoretical Background}{4}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Autonomous Systems and Safety}{4}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Human-Robot Collaboration}{4}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Conventional Risk Assessment and Safety Measures in HRC}{5}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}Impact of AI}{6}{subsection.2.1.3}%
+\contentsline {section}{\numberline {2.2}Scene Graphs}{6}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Existing Work on Spatial Scene Graphs}{7}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}3D Scene Graph}{7}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}SceneGraphFusion}{8}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}ConceptGraphs}{9}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}OpenGraph}{10}{subsection.2.3.4}%
+\contentsline {subsection}{\numberline {2.3.5}Comparison of the Existing Approaches}{10}{subsection.2.3.5}%
+\contentsline {section}{\numberline {2.4}Hydra-Based Spatial Scene Graph Generation}{12}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Input Data and Processing Overview}{12}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Layered 3D Scene Graph Representation}{13}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.3}Incremental Construction of Spatial Layers}{14}{subsection.2.4.3}%
+\contentsline {subsection}{\numberline {2.4.4}Loop Closure, Optimization, and Real-Time Architecture}{14}{subsection.2.4.4}%
+\contentsline {section}{\numberline {2.5}Risk-Annotated Scene Graph Framework Baseline}{15}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Information Flow in the Baseline Framework}{15}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Scene Graph Construction and Risk Annotation}{15}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.5.3}Limitations of the Baseline Framework}{16}{subsection.2.5.3}%
+\contentsline {section}{\numberline {2.6}Lightweight Promptable Segmentation with NanoSAM}{17}{section.2.6}%
+\contentsline {subsection}{\numberline {2.6.1}Architecture of SAM}{18}{subsection.2.6.1}%
+\contentsline {subsection}{\numberline {2.6.2}Knowledge Distillation and MobileSAM}{19}{subsection.2.6.2}%
+\contentsline {subsection}{\numberline {2.6.3}NanoSAM}{19}{subsection.2.6.3}%
+\contentsline {subsection}{\numberline {2.6.4}Limitations}{20}{subsection.2.6.4}%
+\contentsline {section}{\numberline {2.7}Multi-Object Tracking and Data Association}{20}{section.2.7}%
+\contentsline {subsection}{\numberline {2.7.1}The Data Association Problem}{21}{subsection.2.7.1}%
+\contentsline {subsection}{\numberline {2.7.2}Object-Level SLAM with Fusion++}{21}{subsection.2.7.2}%
+\contentsline {subsection}{\numberline {2.7.3}Limitations of Fusion++}{22}{subsection.2.7.3}%
+\contentsline {subsection}{\numberline {2.7.4}Relevance for Persistent Scene Representations}{22}{subsection.2.7.4}%
+\contentsline {section}{\numberline {2.8}Vision-Language Models}{23}{section.2.8}%
+\contentsline {subsection}{\numberline {2.8.1}The Qwen VLM Family}{23}{subsection.2.8.1}%
+\contentsline {section}{\numberline {2.9}Scene Graphs for Downstream Safety Reasoning}{25}{section.2.9}%
+\contentsline {chapter}{\numberline {3}Methodology}{26}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Framework Overview}{26}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Framework Architecture}{26}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Central Design Decisions}{28}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}Data Acquisition and Preprocessing}{30}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Object Segmentation and Persistent Tracking}{31}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Object Proposals and 3D Observations}{32}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Evidence-Based Association}{33}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Track Representation and Local Segments}{35}{subsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.3.4}Transfer of Object Observations to Hydra}{36}{subsection.3.3.4}%
+\contentsline {section}{\numberline {3.4}Semantic Labelling and Risk-Relevant Object Information}{36}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Selection and Presentation of the Object View}{36}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Structured Output and Risk-Relevant Object Information}{37}{subsection.3.4.2}%
+\contentsline {section}{\numberline {3.5}Scene Graph Fusion and Confidence Modelling}{39}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Scene Graph Fusion}{39}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Confidence and Persistence Modelling}{40}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.5.3}Treatment of Static and Dynamic Objects}{41}{subsection.3.5.3}%
+\contentsline {section}{\numberline {3.6}Loop Closure and Multi-Session Consistency}{43}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}Consistency under Loop Closure}{43}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.6.2}Persistence across Sessions}{44}{subsection.3.6.2}%
+\contentsline {chapter}{\numberline {4}Implementation}{45}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Data Collection and Substitute Datasets}{45}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Planned Data-Collection Campaign}{45}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Limitations Encountered}{45}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}Substitute Datasets}{46}{subsection.4.1.3}%
+\contentsline {section}{\numberline {4.2}Software Implementation}{47}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Package Structure and Deployment}{47}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Preprocessor}{49}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Phase~1 Coordinator}{50}{subsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.2.4}Hydra Integration and Session Persistence}{51}{subsection.4.2.4}%
+\contentsline {subsection}{\numberline {4.2.5}Scene Graph Fuser}{53}{subsection.4.2.5}%
+\contentsline {subsection}{\numberline {4.2.6}Portability and Extensibility}{55}{subsection.4.2.6}%
+\contentsline {chapter}{\numberline {5}Results}{56}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Segmentation Backend and Configuration}{56}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Object Tracking and Crop Selection}{59}{section.5.2}%
+\contentsline {section}{\numberline {5.3}VLM and Prompt Comparison}{61}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Visual Results across Environments}{63}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Runtime Performance}{66}{section.5.5}%
+\contentsline {chapter}{\numberline {6}Conclusion and Future Work}{69}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Conclusion}{69}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Limitations and Future Work}{70}{section.6.2}%
+\contentsline {chapter}{\nonumberline Bibliography}{74}{chapter*.42}%
+\contentsline {chapter}{\numberline {A}Prompts of the VLM Comparison}{80}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Zero-Shot Prompt (P1)}{80}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Example-Driven Prompt (P2)}{80}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Structural-Priority Prompt (P3)}{82}{section.A.3}%
+\contentsline {section}{\numberline {A.4}Deployed Prompt with Visual-State Description}{84}{section.A.4}%
+\providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

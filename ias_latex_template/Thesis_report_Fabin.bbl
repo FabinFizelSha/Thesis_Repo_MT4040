@@ -1,0 +1,3413 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{previous_rsg_thesis}{thesis}{}
+      \name{author}{1}{}{%
+        {{hash=2b4e0ae96323260facee5912172d0ed9}{%
+           family={{André Schiel}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {University of Stuttgart}%
+      }
+      \list{location}{1}{%
+        {Stuttgart, Germany}%
+      }
+      \strng{namehash}{2b4e0ae96323260facee5912172d0ed9}
+      \strng{fullhash}{2b4e0ae96323260facee5912172d0ed9}
+      \strng{bibnamehash}{2b4e0ae96323260facee5912172d0ed9}
+      \strng{authorbibnamehash}{2b4e0ae96323260facee5912172d0ed9}
+      \strng{authornamehash}{2b4e0ae96323260facee5912172d0ed9}
+      \strng{authorfullhash}{2b4e0ae96323260facee5912172d0ed9}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Online Risk-Annotated Scene Graphs for Autonomous Systems}}
+      \field{type}{{Master's thesis}}
+      \field{year}{2026}
+    \endentry
+    \entry{ifr2025servicerobots}{online}{}
+      \name{author}{1}{}{%
+        {{hash=ec665a4d6ae588c7e58ebff533460a47}{%
+           family={{International Federation of Robotics}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{ec665a4d6ae588c7e58ebff533460a47}
+      \strng{fullhash}{ec665a4d6ae588c7e58ebff533460a47}
+      \strng{bibnamehash}{ec665a4d6ae588c7e58ebff533460a47}
+      \strng{authorbibnamehash}{ec665a4d6ae588c7e58ebff533460a47}
+      \strng{authornamehash}{ec665a4d6ae588c7e58ebff533460a47}
+      \strng{authorfullhash}{ec665a4d6ae588c7e58ebff533460a47}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{7}
+      \field{month}{10}
+      \field{note}{Press release on World Robotics 2025 -- Service Robots}
+      \field{title}{Service Robots See Global Growth Boom}
+      \field{urlday}{28}
+      \field{urlmonth}{9}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://ifr.org/ifr-press-releases/news/service-robots-see-global-growth-boom
+      \endverb
+      \verb{url}
+      \verb https://ifr.org/ifr-press-releases/news/service-robots-see-global-growth-boom
+      \endverb
+    \endentry
+    \entry{ifr2025robots}{manual}{}
+      \name{author}{1}{}{%
+        {{hash=ec665a4d6ae588c7e58ebff533460a47}{%
+           family={{International Federation of Robotics}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {International Federation of Robotics}%
+      }
+      \strng{namehash}{ec665a4d6ae588c7e58ebff533460a47}
+      \strng{fullhash}{ec665a4d6ae588c7e58ebff533460a47}
+      \strng{bibnamehash}{ec665a4d6ae588c7e58ebff533460a47}
+      \strng{authorbibnamehash}{ec665a4d6ae588c7e58ebff533460a47}
+      \strng{authornamehash}{ec665a4d6ae588c7e58ebff533460a47}
+      \strng{authorfullhash}{ec665a4d6ae588c7e58ebff533460a47}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{World Robotics 2025: Press Conference Presentation}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://ifr.org/downloads/press_docs/PressConference2025_presentation.pdf
+      \endverb
+      \verb{url}
+      \verb https://ifr.org/downloads/press_docs/PressConference2025_presentation.pdf
+      \endverb
+    \endentry
+    \entry{silvaneto2022aisafetyassurance}{article}{}
+      \name{author}{4}{}{%
+        {{hash=e58c59e2b5efc39cebd8d4be797506e1}{%
+           family={Silva\bibnamedelima Neto},
+           familyi={S\bibinitperiod\bibinitdelim N\bibinitperiod},
+           given={Antonio\bibnamedelima V.},
+           giveni={A\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+        {{hash=2bcd960abeee11c8f7170a46e3c0a5a9}{%
+           family={Camargo},
+           familyi={C\bibinitperiod},
+           given={João\bibnamedelima B.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=7dea736022874c089f1dcf0f99f6f3a7}{%
+           family={Almeida},
+           familyi={A\bibinitperiod},
+           given={Jorge\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=c42850625226ebf27d3fc91aa4829fe0}{%
+           family={Cugnasca},
+           familyi={C\bibinitperiod},
+           given={Paulo\bibnamedelima S.},
+           giveni={P\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{da6cdf3701c034ae3d85efded0d096ee}
+      \strng{fullhash}{1364942c4861338c7de17b77da3fb492}
+      \strng{bibnamehash}{1364942c4861338c7de17b77da3fb492}
+      \strng{authorbibnamehash}{1364942c4861338c7de17b77da3fb492}
+      \strng{authornamehash}{da6cdf3701c034ae3d85efded0d096ee}
+      \strng{authorfullhash}{1364942c4861338c7de17b77da3fb492}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Access}
+      \field{title}{Safety Assurance of Artificial Intelligence-Based Systems: A Systematic Literature Review on the State of the Art and Guidelines for Future Work}
+      \field{volume}{10}
+      \field{year}{2022}
+      \field{pages}{130733\bibrangedash 130770}
+      \range{pages}{38}
+      \verb{doi}
+      \verb 10.1109/ACCESS.2022.3229233
+      \endverb
+    \endentry
+    \entry{iso12100}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {International Organization for Standardization}%
+      }
+      \strng{namehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{bibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorbibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
+      \field{extraname}{1}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{ISO 12100: Safety of machinery -- General principles for design -- Risk assessment and risk reduction}
+      \field{year}{2010}
+    \endentry
+    \entry{grimmeisen2023continuousrisk}{inproceedings}{}
+      \name{author}{4}{}{%
+        {{hash=1eb9e861926cf2594d597220f96c8353}{%
+           family={Grimmeisen},
+           familyi={G\bibinitperiod},
+           given={Philipp},
+           giveni={P\bibinitperiod}}}%
+        {{hash=e395e2f4cbf6e4c849ddfa1a507029e7}{%
+           family={Golwalkar},
+           familyi={G\bibinitperiod},
+           given={Rucha},
+           giveni={R\bibinitperiod}}}%
+        {{hash=17d5a35cb372c98ceb8c2c4b53764963}{%
+           family={Ma},
+           familyi={M\bibinitperiod},
+           given={Yuliang},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=3660ab46632e264322c080620d70ef6a}{%
+           family={Morozov},
+           familyi={M\bibinitperiod},
+           given={Andrey},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{d0e9ee550c2cce80be9cefc240640d88}
+      \strng{fullhash}{fae7227756601197a3651bf9c4110f2b}
+      \strng{bibnamehash}{fae7227756601197a3651bf9c4110f2b}
+      \strng{authorbibnamehash}{fae7227756601197a3651bf9c4110f2b}
+      \strng{authornamehash}{d0e9ee550c2cce80be9cefc240640d88}
+      \strng{authorfullhash}{fae7227756601197a3651bf9c4110f2b}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2023 IEEE 19th International Conference on Automation Science and Engineering (CASE)}
+      \field{title}{Automated and Continuous Risk Assessment for ROS-Based Software-Defined Robotic Systems}
+      \field{year}{2023}
+      \field{pages}{1\bibrangedash 7}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/CASE56687.2023.10260416
+      \endverb
+    \endentry
+    \entry{armeni2019threedscenegraph}{inproceedings}{}
+      \name{author}{7}{}{%
+        {{hash=60c30c11033d50a7830227e21d7de619}{%
+           family={Armeni},
+           familyi={A\bibinitperiod},
+           given={Iro},
+           giveni={I\bibinitperiod}}}%
+        {{hash=9e3c3454501b151b39c1719675d1a775}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={Zhi-Yang},
+           giveni={Z\bibinithyphendelim Y\bibinitperiod}}}%
+        {{hash=d9806662b24ca486664faa2ddb093991}{%
+           family={Gwak},
+           familyi={G\bibinitperiod},
+           given={JunYoung},
+           giveni={J\bibinitperiod}}}%
+        {{hash=5c4d5bffbf12972d7fa07562ce912187}{%
+           family={Zamir},
+           familyi={Z\bibinitperiod},
+           given={Amir\bibnamedelima R.},
+           giveni={A\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=bedef3752e42cc8501a95a23af0db2f8}{%
+           family={Fischer},
+           familyi={F\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod}}}%
+        {{hash=c75a5377b6dc5213831576e88ffe553c}{%
+           family={Malik},
+           familyi={M\bibinitperiod},
+           given={Jitendra},
+           giveni={J\bibinitperiod}}}%
+        {{hash=e29c20003a517abaaac28852301c03c2}{%
+           family={Savarese},
+           familyi={S\bibinitperiod},
+           given={Silvio},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{de3c515bc48296129d43d2159e554292}
+      \strng{fullhash}{e576700b771a7af1542547e6875e8de5}
+      \strng{bibnamehash}{e576700b771a7af1542547e6875e8de5}
+      \strng{authorbibnamehash}{e576700b771a7af1542547e6875e8de5}
+      \strng{authornamehash}{de3c515bc48296129d43d2159e554292}
+      \strng{authorfullhash}{e576700b771a7af1542547e6875e8de5}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE/CVF International Conference on Computer Vision}
+      \field{title}{3D Scene Graph: A Structure for Unified Semantics, 3D Space, and Camera}
+      \field{year}{2019}
+      \field{pages}{5664\bibrangedash 5673}
+      \range{pages}{10}
+    \endentry
+    \entry{wu2021scenegraphfusion}{inproceedings}{}
+      \name{author}{5}{}{%
+        {{hash=34a56aa54c3702d3d9348e07e833f9da}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Shun-Cheng},
+           giveni={S\bibinithyphendelim C\bibinitperiod}}}%
+        {{hash=136914b01c417ab8f177ac1a322bdfa6}{%
+           family={Wald},
+           familyi={W\bibinitperiod},
+           given={Johanna},
+           giveni={J\bibinitperiod}}}%
+        {{hash=b7be7bb00eaa87f428d0b9d1fe8c2553}{%
+           family={Tateno},
+           familyi={T\bibinitperiod},
+           given={Keisuke},
+           giveni={K\bibinitperiod}}}%
+        {{hash=c107bbd317cd780c2aa7006dbe61d83f}{%
+           family={Navab},
+           familyi={N\bibinitperiod},
+           given={Nassir},
+           giveni={N\bibinitperiod}}}%
+        {{hash=e71e31ec8fee14d9e0a2df6e9a85f2c4}{%
+           family={Tombari},
+           familyi={T\bibinitperiod},
+           given={Federico},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{41744135bb08888cbe877046d44e5982}
+      \strng{fullhash}{31291ab042e33f171b66767297390d22}
+      \strng{bibnamehash}{31291ab042e33f171b66767297390d22}
+      \strng{authorbibnamehash}{31291ab042e33f171b66767297390d22}
+      \strng{authornamehash}{41744135bb08888cbe877046d44e5982}
+      \strng{authorfullhash}{31291ab042e33f171b66767297390d22}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition}
+      \field{title}{SceneGraphFusion: Incremental 3D Scene Graph Prediction from RGB-D Sequences}
+      \field{year}{2021}
+      \field{pages}{7515\bibrangedash 7525}
+      \range{pages}{11}
+    \endentry
+    \entry{hughes2022hydra}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{hash=55da565cab1804857dca1d2f72263858}{%
+           family={Hughes},
+           familyi={H\bibinitperiod},
+           given={Nathan},
+           giveni={N\bibinitperiod}}}%
+        {{hash=10f98f99a9c111b003f3799142a50c0e}{%
+           family={Chang},
+           familyi={C\bibinitperiod},
+           given={Yun},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=09ed5bfe663f495a0cb6828e722b7919}{%
+           family={Carlone},
+           familyi={C\bibinitperiod},
+           given={Luca},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York City, NY, USA}%
+      }
+      \strng{namehash}{274c94f0082805c9f33bc14574aef50d}
+      \strng{fullhash}{9fdb7b507b39009878916f4e980f2a48}
+      \strng{bibnamehash}{9fdb7b507b39009878916f4e980f2a48}
+      \strng{authorbibnamehash}{9fdb7b507b39009878916f4e980f2a48}
+      \strng{authornamehash}{274c94f0082805c9f33bc14574aef50d}
+      \strng{authorfullhash}{9fdb7b507b39009878916f4e980f2a48}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Robotics: Science and Systems}
+      \field{title}{Hydra: A Real-time Spatial Perception System for 3D Scene Graph Construction and Optimization}
+      \field{year}{2022}
+    \endentry
+    \entry{gu2024conceptgraphs}{inproceedings}{}
+      \name{author}{16}{}{%
+        {{hash=33348af729fe6269e020eb6385e77773}{%
+           family={Gu},
+           familyi={G\bibinitperiod},
+           given={Qiao},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=88654af11dc6e43b2acc5c4b108df5fc}{%
+           family={Kuwajerwala},
+           familyi={K\bibinitperiod},
+           given={Ali},
+           giveni={A\bibinitperiod}}}%
+        {{hash=929b6bfef8474e6c9917d05891502299}{%
+           family={Morin},
+           familyi={M\bibinitperiod},
+           given={Sacha},
+           giveni={S\bibinitperiod}}}%
+        {{hash=6ce2ec3bb10a1f4268e04ea143952547}{%
+           family={Jatavallabhula},
+           familyi={J\bibinitperiod},
+           given={Krishna\bibnamedelima Murthy},
+           giveni={K\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=b13361a49349c400f588620fa780e3c4}{%
+           family={Sen},
+           familyi={S\bibinitperiod},
+           given={Bipasha},
+           giveni={B\bibinitperiod}}}%
+        {{hash=60fb8a674557c18083c72009063bbb54}{%
+           family={Agarwal},
+           familyi={A\bibinitperiod},
+           given={Aditya},
+           giveni={A\bibinitperiod}}}%
+        {{hash=5511682a73e1cd6407feb0aa4cb5ca36}{%
+           family={Rivera},
+           familyi={R\bibinitperiod},
+           given={Corban},
+           giveni={C\bibinitperiod}}}%
+        {{hash=88c7f6c0c33dc4d9d14f34d0e2cf1282}{%
+           family={Paul},
+           familyi={P\bibinitperiod},
+           given={William},
+           giveni={W\bibinitperiod}}}%
+        {{hash=9790916aea9caf4d7b1b6dd4fddd49c1}{%
+           family={Ellis},
+           familyi={E\bibinitperiod},
+           given={Kirsty},
+           giveni={K\bibinitperiod}}}%
+        {{hash=58e34e482e0dd6e755329ae57da3b293}{%
+           family={Chellappa},
+           familyi={C\bibinitperiod},
+           given={Rama},
+           giveni={R\bibinitperiod}}}%
+        {{hash=97044e575d3c0a3dd2551779810add07}{%
+           family={Gan},
+           familyi={G\bibinitperiod},
+           given={Chuang},
+           giveni={C\bibinitperiod}}}%
+        {{hash=c579971f076a3407cb7ead563ea6635a}{%
+           family={Melo},
+           familyi={M\bibinitperiod},
+           given={Celso\bibnamedelima Miguel},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{hash=5c7ff02e1f8b4c4aa7bfddece14f23d2}{%
+           family={Tenenbaum},
+           familyi={T\bibinitperiod},
+           given={Joshua\bibnamedelima B.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=2a80dd1cae02059e95bfed2f2715fd0a}{%
+           family={Torralba},
+           familyi={T\bibinitperiod},
+           given={Antonio},
+           giveni={A\bibinitperiod}}}%
+        {{hash=48e4453c138edbc36ce35f792ee4e636}{%
+           family={Shkurti},
+           familyi={S\bibinitperiod},
+           given={Florian},
+           giveni={F\bibinitperiod}}}%
+        {{hash=f3cc60b9900a00fd78f1896a99c71bf5}{%
+           family={Paull},
+           familyi={P\bibinitperiod},
+           given={Liam},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{cab573102e0c1a29db33b2b744a636b6}
+      \strng{fullhash}{7b9cd5791fbbfeb028e0e779c6a55f26}
+      \strng{bibnamehash}{cab573102e0c1a29db33b2b744a636b6}
+      \strng{authorbibnamehash}{cab573102e0c1a29db33b2b744a636b6}
+      \strng{authornamehash}{cab573102e0c1a29db33b2b744a636b6}
+      \strng{authorfullhash}{7b9cd5791fbbfeb028e0e779c6a55f26}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2024 IEEE International Conference on Robotics and Automation}
+      \field{title}{ConceptGraphs: Open-Vocabulary 3D Scene Graphs for Perception and Planning}
+      \field{year}{2024}
+      \field{pages}{5021\bibrangedash 5028}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1109/ICRA57147.2024.10610243
+      \endverb
+    \endentry
+    \entry{mullen2024safetydetect}{article}{}
+      \name{author}{6}{}{%
+        {{hash=1708cbf02094cfb19b6153d3f236452e}{%
+           family={Mullen},
+           familyi={M\bibinitperiod},
+           given={James\bibnamedelimb F.\bibnamedelimi Jr.},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=70a9a4d7087f170b184ae88c487a5e3d}{%
+           family={Goyal},
+           familyi={G\bibinitperiod},
+           given={Prasoon},
+           giveni={P\bibinitperiod}}}%
+        {{hash=cf4752083fe4fa3d3d4cb6236b76782c}{%
+           family={Piramuthu},
+           familyi={P\bibinitperiod},
+           given={Robinson},
+           giveni={R\bibinitperiod}}}%
+        {{hash=f35b7849f248962294f5455896770289}{%
+           family={Johnston},
+           familyi={J\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=d350899843e74c7cb6f945d48def0dfa}{%
+           family={Manocha},
+           familyi={M\bibinitperiod},
+           given={Dinesh},
+           giveni={D\bibinitperiod}}}%
+        {{hash=d14709f8767eafe6ff757dd73b3965df}{%
+           family={Ghanadan},
+           familyi={G\bibinitperiod},
+           given={Reza},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{adddb188b06ade48852f668a9ff8b8f5}
+      \strng{fullhash}{8e958fb6b87d1a13724693afcabb20ff}
+      \strng{bibnamehash}{8e958fb6b87d1a13724693afcabb20ff}
+      \strng{authorbibnamehash}{8e958fb6b87d1a13724693afcabb20ff}
+      \strng{authornamehash}{adddb188b06ade48852f668a9ff8b8f5}
+      \strng{authorfullhash}{8e958fb6b87d1a13724693afcabb20ff}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Robotics and Automation Letters}
+      \field{number}{10}
+      \field{title}{``Don't Forget to Put the Milk Back!'' Dataset for Enabling Embodied Agents to Detect Anomalous Situations}
+      \field{volume}{9}
+      \field{year}{2024}
+      \field{pages}{9087\bibrangedash 9094}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1109/LRA.2024.3430129
+      \endverb
+    \endentry
+    \entry{macenski2022ros2}{article}{}
+      \name{author}{5}{}{%
+        {{hash=7b84d10a03303cd00f198fefb38a5da3}{%
+           family={Macenski},
+           familyi={M\bibinitperiod},
+           given={Steven},
+           giveni={S\bibinitperiod}}}%
+        {{hash=0d11ace6e44e4742ea1692d7ddf4819e}{%
+           family={Foote},
+           familyi={F\bibinitperiod},
+           given={Tully},
+           giveni={T\bibinitperiod}}}%
+        {{hash=a8ad4a5f43253f69552460c946e34e49}{%
+           family={Gerkey},
+           familyi={G\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod}}}%
+        {{hash=4e2c9f9d04cf548117105f50a9c8a7a1}{%
+           family={Lalancette},
+           familyi={L\bibinitperiod},
+           given={Chris},
+           giveni={C\bibinitperiod}}}%
+        {{hash=fe838d86b89f8983167a3747e11998bb}{%
+           family={Woodall},
+           familyi={W\bibinitperiod},
+           given={William},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{4a195e02383364d4009f77ca22451e11}
+      \strng{fullhash}{c321d95ccac4f92536f0f1ed99f34d05}
+      \strng{bibnamehash}{c321d95ccac4f92536f0f1ed99f34d05}
+      \strng{authorbibnamehash}{c321d95ccac4f92536f0f1ed99f34d05}
+      \strng{authornamehash}{4a195e02383364d4009f77ca22451e11}
+      \strng{authorfullhash}{c321d95ccac4f92536f0f1ed99f34d05}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Science Robotics}
+      \field{number}{66}
+      \field{title}{Robot Operating System 2: Design, Architecture, and Uses in the Wild}
+      \field{volume}{7}
+      \field{year}{2022}
+      \field{pages}{eabm6074}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1126/scirobotics.abm6074
+      \endverb
+    \endentry
+    \entry{rosinol2021kimera}{article}{}
+      \name{author}{8}{}{%
+        {{hash=5dc799beb24ba2db0927a232edbf7b11}{%
+           family={Rosinol},
+           familyi={R\bibinitperiod},
+           given={Antoni},
+           giveni={A\bibinitperiod}}}%
+        {{hash=6ead12d6530a5c5e3e56cd16062fc4dd}{%
+           family={Violette},
+           familyi={V\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod}}}%
+        {{hash=480ba2e837aa0fced00d93f655ead078}{%
+           family={Abate},
+           familyi={A\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod}}}%
+        {{hash=55da565cab1804857dca1d2f72263858}{%
+           family={Hughes},
+           familyi={H\bibinitperiod},
+           given={Nathan},
+           giveni={N\bibinitperiod}}}%
+        {{hash=10f98f99a9c111b003f3799142a50c0e}{%
+           family={Chang},
+           familyi={C\bibinitperiod},
+           given={Yun},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=d974bcbcfb896ede0cda72309f4f0f79}{%
+           family={Shi},
+           familyi={S\bibinitperiod},
+           given={Jingnan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=b5e41df848354543d1901e8689521c2b}{%
+           family={Gupta},
+           familyi={G\bibinitperiod},
+           given={Arjun},
+           giveni={A\bibinitperiod}}}%
+        {{hash=09ed5bfe663f495a0cb6828e722b7919}{%
+           family={Carlone},
+           familyi={C\bibinitperiod},
+           given={Luca},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{b4949d11292c3c6983ed178a0c8fda5a}
+      \strng{fullhash}{b91f6460d1f2070f06a33eb9d8b51646}
+      \strng{bibnamehash}{b91f6460d1f2070f06a33eb9d8b51646}
+      \strng{authorbibnamehash}{b91f6460d1f2070f06a33eb9d8b51646}
+      \strng{authornamehash}{b4949d11292c3c6983ed178a0c8fda5a}
+      \strng{authorfullhash}{b91f6460d1f2070f06a33eb9d8b51646}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The International Journal of Robotics Research}
+      \field{number}{12--14}
+      \field{title}{Kimera: From SLAM to spatial perception with 3D dynamic scene graphs}
+      \field{volume}{40}
+      \field{year}{2021}
+      \field{pages}{1510\bibrangedash 1546}
+      \range{pages}{37}
+      \verb{doi}
+      \verb 10.1177/02783649211056674
+      \endverb
+    \endentry
+    \entry{shi2020openloris}{inproceedings}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{hash=ec96604bf91296a660115fcb67016cc6}{%
+           family={Shi},
+           familyi={S\bibinitperiod},
+           given={Xuesong},
+           giveni={X\bibinitperiod}}}%
+        {{hash=d8c7ba08ff912d67c21919b61c13074d}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Dongjiang},
+           giveni={D\bibinitperiod}}}%
+        {{hash=371d9796cb8036a22427ddff728ba78b}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Pengpeng},
+           giveni={P\bibinitperiod}}}%
+        {{hash=2cbf47135fb62f95409048e1c00293f0}{%
+           family={Tian},
+           familyi={T\bibinitperiod},
+           given={Qinbin},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=e0a01281878ed4b3e1589ced830e2548}{%
+           family={Tian},
+           familyi={T\bibinitperiod},
+           given={Yuxin},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=e9a64d291822511c7405c6f9ecc8a4f6}{%
+           family={Long},
+           familyi={L\bibinitperiod},
+           given={Qiwei},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=2c4e95b6f42222ebcf87d1475956b531}{%
+           family={Zhu},
+           familyi={Z\bibinitperiod},
+           given={Chunhao},
+           giveni={C\bibinitperiod}}}%
+        {{hash=36d3d1bd454a1ba40625a9bf36794ae1}{%
+           family={Song},
+           familyi={S\bibinitperiod},
+           given={Jingwei},
+           giveni={J\bibinitperiod}}}%
+        {{hash=c600cd607aff6774d43858de13876676}{%
+           family={Qiao},
+           familyi={Q\bibinitperiod},
+           given={Fei},
+           giveni={F\bibinitperiod}}}%
+        {{hash=da5283630e781fb48ecf4859f54bca52}{%
+           family={Song},
+           familyi={S\bibinitperiod},
+           given={Le},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{d0033f50f9f831cd208ed9cf7be1a0c3}
+      \strng{fullhash}{93fd559970842eb0b5e45034bc47b322}
+      \strng{bibnamehash}{93fd559970842eb0b5e45034bc47b322}
+      \strng{authorbibnamehash}{93fd559970842eb0b5e45034bc47b322}
+      \strng{authornamehash}{d0033f50f9f831cd208ed9cf7be1a0c3}
+      \strng{authorfullhash}{93fd559970842eb0b5e45034bc47b322}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2020 IEEE International Conference on Robotics and Automation (ICRA)}
+      \field{title}{Are We Ready for Service Robots? {T}he {OpenLORIS-Scene} Datasets for Lifelong {SLAM}}
+      \field{year}{2020}
+      \field{pages}{3139\bibrangedash 3145}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/ICRA40945.2020.9196638
+      \endverb
+    \endentry
+    \entry{osborne2022decisionmaking}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{hash=7088a38ab3deffc1d4f6932deb5dcba6}{%
+           family={Osborne},
+           familyi={O\bibinitperiod},
+           given={Matthew},
+           giveni={M\bibinitperiod}}}%
+        {{hash=8f0298f5af2a3445fef08429b0874528}{%
+           family={Hawkins},
+           familyi={H\bibinitperiod},
+           given={Richard\bibnamedelima David},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=8f3f647ab32b2579e34200ff2dfe05a6}{%
+           family={McDermid},
+           familyi={M\bibinitperiod},
+           given={John\bibnamedelima Alexander},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{1b6f0fa51a9106eb98e13f7b6196e48f}
+      \strng{fullhash}{6f71aa560eafb65f9d0dd143e09e5d5d}
+      \strng{bibnamehash}{6f71aa560eafb65f9d0dd143e09e5d5d}
+      \strng{authorbibnamehash}{6f71aa560eafb65f9d0dd143e09e5d5d}
+      \strng{authornamehash}{1b6f0fa51a9106eb98e13f7b6196e48f}
+      \strng{authorfullhash}{6f71aa560eafb65f9d0dd143e09e5d5d}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Computer Safety, Reliability, and Security}
+      \field{series}{Lecture Notes in Computer Science}
+      \field{title}{Analysing the Safety of Decision-Making in Autonomous Systems}
+      \field{volume}{13414}
+      \field{year}{2022}
+      \field{pages}{3\bibrangedash 16}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1007/978-3-031-14835-4_1
+      \endverb
+    \endentry
+    \entry{avizienis2004dependability}{article}{}
+      \name{author}{4}{}{%
+        {{hash=38fa98062590d37d4d14772d3d2466d4}{%
+           family={Avizienis},
+           familyi={A\bibinitperiod},
+           given={Algirdas},
+           giveni={A\bibinitperiod}}}%
+        {{hash=88ac1497be18842438f286d0b41a2c06}{%
+           family={Laprie},
+           familyi={L\bibinitperiod},
+           given={Jean-Claude},
+           giveni={J\bibinithyphendelim C\bibinitperiod}}}%
+        {{hash=76332c6371627eade995a45d9e642654}{%
+           family={Randell},
+           familyi={R\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod}}}%
+        {{hash=186c616f1893ab90fedbb256a5d7d55d}{%
+           family={Landwehr},
+           familyi={L\bibinitperiod},
+           given={Carl},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{2c98a92bd60a6491075dc7e0a60207ff}
+      \strng{fullhash}{0207c0848cdc10a80f5b71f387dfdf21}
+      \strng{bibnamehash}{0207c0848cdc10a80f5b71f387dfdf21}
+      \strng{authorbibnamehash}{0207c0848cdc10a80f5b71f387dfdf21}
+      \strng{authornamehash}{2c98a92bd60a6491075dc7e0a60207ff}
+      \strng{authorfullhash}{0207c0848cdc10a80f5b71f387dfdf21}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Dependable and Secure Computing}
+      \field{number}{1}
+      \field{title}{Basic Concepts and Taxonomy of Dependable and Secure Computing}
+      \field{volume}{1}
+      \field{year}{2004}
+      \field{pages}{11\bibrangedash 33}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1109/TDSC.2004.2
+      \endverb
+    \endentry
+    \entry{iso10218_1_2025}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {International Organization for Standardization}%
+      }
+      \strng{namehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{bibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorbibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{ISO 10218-1:2025 Robotics -- Safety requirements -- Part 1: Industrial robots}
+      \field{urlday}{25}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.iso.org/standard/73933.html
+      \endverb
+      \verb{url}
+      \verb https://www.iso.org/standard/73933.html
+      \endverb
+    \endentry
+    \entry{iso10218_2_2025}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {International Organization for Standardization}%
+      }
+      \strng{namehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{bibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorbibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
+      \field{extraname}{3}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{ISO 10218-2:2025 Robotics -- Safety requirements -- Part 2: Industrial robot applications and robot cells}
+      \field{urlday}{25}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.iso.org/standard/73934.html
+      \endverb
+      \verb{url}
+      \verb https://www.iso.org/standard/73934.html
+      \endverb
+    \endentry
+    \entry{iso15066}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=7058e4bd76f877c52b621c942b30613c}{%
+           family={{International Organization for Standardization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {International Organization for Standardization}%
+      }
+      \strng{namehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{fullhash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{bibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorbibnamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authornamehash}{7058e4bd76f877c52b621c942b30613c}
+      \strng{authorfullhash}{7058e4bd76f877c52b621c942b30613c}
+      \field{extraname}{4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{ISO/TS 15066:2016 Robots and robotic devices -- Collaborative robots}
+      \field{urlday}{25}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{2016}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.iso.org/standard/62996.html
+      \endverb
+      \verb{url}
+      \verb https://www.iso.org/standard/62996.html
+      \endverb
+    \endentry
+    \entry{europeancommission2021industry5}{report}{}
+      \name{author}{1}{}{%
+        {{hash=a1b813a6e85874b4c945aec2cdbea74c}{%
+           family={{European Commission}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {European Commission}%
+      }
+      \strng{namehash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{fullhash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{bibnamehash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{authorbibnamehash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{authornamehash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \strng{authorfullhash}{a1b813a6e85874b4c945aec2cdbea74c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Industry 5.0: Towards a sustainable, human-centric and resilient European industry}
+      \field{urlday}{25}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://op.europa.eu/en/publication-detail/-/publication/468a892a-5097-11eb-b59f-01aa75ed71a1
+      \endverb
+      \verb{url}
+      \verb https://op.europa.eu/en/publication-detail/-/publication/468a892a-5097-11eb-b59f-01aa75ed71a1
+      \endverb
+    \endentry
+    \entry{kumar2021hrc}{article}{}
+      \name{author}{3}{}{%
+        {{hash=6b3b2e98b25258c824c01c4931bed75d}{%
+           family={Kumar},
+           familyi={K\bibinitperiod},
+           given={Shitij\bibnamedelima Pravin},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=6fd26041be49cbec71c72b7bbe5573b0}{%
+           family={Savur},
+           familyi={S\bibinitperiod},
+           given={Celal},
+           giveni={C\bibinitperiod}}}%
+        {{hash=29fe0a8675f19f1b0400e111ed6bb957}{%
+           family={Sahin},
+           familyi={S\bibinitperiod},
+           given={Ferat},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{fcb865ff9cc43917748c124e7893ab1b}
+      \strng{fullhash}{299637f907463ccf0d4833bd0e793cef}
+      \strng{bibnamehash}{299637f907463ccf0d4833bd0e793cef}
+      \strng{authorbibnamehash}{299637f907463ccf0d4833bd0e793cef}
+      \strng{authornamehash}{fcb865ff9cc43917748c124e7893ab1b}
+      \strng{authorfullhash}{299637f907463ccf0d4833bd0e793cef}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Systems, Man, and Cybernetics: Systems}
+      \field{number}{1}
+      \field{title}{Survey of Human--Robot Collaboration in Industrial Settings: Awareness, Intelligence, and Compliance}
+      \field{volume}{51}
+      \field{year}{2021}
+      \field{pages}{280\bibrangedash 297}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1109/TSMC.2020.3041231
+      \endverb
+    \endentry
+    \entry{marvel2013ssm}{article}{}
+      \name{author}{1}{}{%
+        {{hash=c5de07560862fe3e0d163394a2ae9d9f}{%
+           family={Marvel},
+           familyi={M\bibinitperiod},
+           given={Jeremy\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{c5de07560862fe3e0d163394a2ae9d9f}
+      \strng{fullhash}{c5de07560862fe3e0d163394a2ae9d9f}
+      \strng{bibnamehash}{c5de07560862fe3e0d163394a2ae9d9f}
+      \strng{authorbibnamehash}{c5de07560862fe3e0d163394a2ae9d9f}
+      \strng{authornamehash}{c5de07560862fe3e0d163394a2ae9d9f}
+      \strng{authorfullhash}{c5de07560862fe3e0d163394a2ae9d9f}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Automation Science and Engineering}
+      \field{number}{2}
+      \field{title}{Performance Metrics of Speed and Separation Monitoring in Shared Workspaces}
+      \field{volume}{10}
+      \field{year}{2013}
+      \field{pages}{405\bibrangedash 414}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1109/TASE.2013.2237904
+      \endverb
+    \endentry
+    \entry{johnson2015scenegraphs}{inproceedings}{}
+      \name{author}{7}{}{%
+        {{hash=90edc587e1d523d4e173b1fe6e733445}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Justin},
+           giveni={J\bibinitperiod}}}%
+        {{hash=e9cf8ade7c94f1084ea6832928a36fef}{%
+           family={Krishna},
+           familyi={K\bibinitperiod},
+           given={Ranjay},
+           giveni={R\bibinitperiod}}}%
+        {{hash=93fa445b3e108af4e0bc57e8fc211c74}{%
+           family={Stark},
+           familyi={S\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=2afdae52015b97674d81efea449edce2}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Li-Jia},
+           giveni={L\bibinithyphendelim J\bibinitperiod}}}%
+        {{hash=bd5560c0c54d9552cb7194da66c1b047}{%
+           family={Shamma},
+           familyi={S\bibinitperiod},
+           given={David\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=bb1df70dce464605ddd9cf83485d8db1}{%
+           family={Bernstein},
+           familyi={B\bibinitperiod},
+           given={Michael\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=cd00ce5bc45f687c432e52e0fa1a7aa6}{%
+           family={Fei-Fei},
+           familyi={F\bibinithyphendelim F\bibinitperiod},
+           given={Li},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{703afbca586b4470d0f3fab18063c292}
+      \strng{fullhash}{840d34aa6f771751170f4e82b0f6f543}
+      \strng{bibnamehash}{840d34aa6f771751170f4e82b0f6f543}
+      \strng{authorbibnamehash}{840d34aa6f771751170f4e82b0f6f543}
+      \strng{authornamehash}{703afbca586b4470d0f3fab18063c292}
+      \strng{authorfullhash}{840d34aa6f771751170f4e82b0f6f543}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition}
+      \field{title}{Image Retrieval Using Scene Graphs}
+      \field{year}{2015}
+      \field{pages}{3668\bibrangedash 3678}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1109/CVPR.2015.7298990
+      \endverb
+    \endentry
+    \entry{krishna2017visualgenome}{article}{}
+      \name{author}{12}{}{%
+        {{hash=e9cf8ade7c94f1084ea6832928a36fef}{%
+           family={Krishna},
+           familyi={K\bibinitperiod},
+           given={Ranjay},
+           giveni={R\bibinitperiod}}}%
+        {{hash=f86434cb0d86ba7eac5b0e3f3236abf0}{%
+           family={Zhu},
+           familyi={Z\bibinitperiod},
+           given={Yuke},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=3a5173ca0a5b2415dd44ff7cdb78df26}{%
+           family={Groth},
+           familyi={G\bibinitperiod},
+           given={Oliver},
+           giveni={O\bibinitperiod}}}%
+        {{hash=90edc587e1d523d4e173b1fe6e733445}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={Justin},
+           giveni={J\bibinitperiod}}}%
+        {{hash=017446a099a91877e510b892600019e6}{%
+           family={Hata},
+           familyi={H\bibinitperiod},
+           given={Kenji},
+           giveni={K\bibinitperiod}}}%
+        {{hash=8124ec435d0bb1c20f7d1c980269590c}{%
+           family={Kravitz},
+           familyi={K\bibinitperiod},
+           given={Joshua},
+           giveni={J\bibinitperiod}}}%
+        {{hash=1d08e476f1c877179a73cc102d697904}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Stephanie},
+           giveni={S\bibinitperiod}}}%
+        {{hash=27bc92f2de97cf6b5dcb5c329d6188e3}{%
+           family={Kalantidis},
+           familyi={K\bibinitperiod},
+           given={Yannis},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=2afdae52015b97674d81efea449edce2}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Li-Jia},
+           giveni={L\bibinithyphendelim J\bibinitperiod}}}%
+        {{hash=bd5560c0c54d9552cb7194da66c1b047}{%
+           family={Shamma},
+           familyi={S\bibinitperiod},
+           given={David\bibnamedelima A.},
+           giveni={D\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=bb1df70dce464605ddd9cf83485d8db1}{%
+           family={Bernstein},
+           familyi={B\bibinitperiod},
+           given={Michael\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=cd00ce5bc45f687c432e52e0fa1a7aa6}{%
+           family={Fei-Fei},
+           familyi={F\bibinithyphendelim F\bibinitperiod},
+           given={Li},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{6e123636292d5acb3e59a2dea095df77}
+      \strng{fullhash}{d88292d711d29fae7152180f34a925ad}
+      \strng{bibnamehash}{6e123636292d5acb3e59a2dea095df77}
+      \strng{authorbibnamehash}{6e123636292d5acb3e59a2dea095df77}
+      \strng{authornamehash}{6e123636292d5acb3e59a2dea095df77}
+      \strng{authorfullhash}{d88292d711d29fae7152180f34a925ad}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Computer Vision}
+      \field{title}{Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations}
+      \field{volume}{123}
+      \field{year}{2017}
+      \field{pages}{32\bibrangedash 73}
+      \range{pages}{42}
+      \verb{doi}
+      \verb 10.1007/s11263-016-0981-7
+      \endverb
+    \endentry
+    \entry{deng2024opengraph}{article}{}
+      \name{author}{7}{}{%
+        {{hash=ec2f54bc7bfc9e5bba1d6a475f134fa1}{%
+           family={Deng},
+           familyi={D\bibinitperiod},
+           given={Yinan},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=e73eb8e8f3ca0ffcf80957cead900014}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Jiahui},
+           giveni={J\bibinitperiod}}}%
+        {{hash=6de6f6b33859f102400f2bfe31733554}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Jingyu},
+           giveni={J\bibinitperiod}}}%
+        {{hash=c9e95f3d8f6e59e53d1638983fe50162}{%
+           family={Tian},
+           familyi={T\bibinitperiod},
+           given={Xinyu},
+           giveni={X\bibinitperiod}}}%
+        {{hash=6ea68a22ff5e0cd1fe65c51e2fe661f3}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Guangyan},
+           giveni={G\bibinitperiod}}}%
+        {{hash=446e84a6f09f26fc6cf5730853e551ba}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Yi},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=f0585a02c4bfb50387778d23989b7934}{%
+           family={Yue},
+           familyi={Y\bibinitperiod},
+           given={Yufeng},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{e68f18542e8e3cf23d060a87d3ee46ad}
+      \strng{fullhash}{4a996f7772591f58353ee2858a5ceb38}
+      \strng{bibnamehash}{4a996f7772591f58353ee2858a5ceb38}
+      \strng{authorbibnamehash}{4a996f7772591f58353ee2858a5ceb38}
+      \strng{authornamehash}{e68f18542e8e3cf23d060a87d3ee46ad}
+      \strng{authorfullhash}{4a996f7772591f58353ee2858a5ceb38}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Robotics and Automation Letters}
+      \field{number}{10}
+      \field{title}{OpenGraph: Open-Vocabulary Hierarchical 3D Graph Representation in Large-Scale Outdoor Environments}
+      \field{volume}{9}
+      \field{year}{2024}
+      \field{pages}{8402\bibrangedash 8409}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1109/LRA.2024.3439122
+      \endverb
+    \endentry
+    \entry{wang2021hrnet}{article}{}
+      \name{author}{12}{}{%
+        {{hash=06b47d0dcf324aeafa35d1a8666637ba}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Jingdong},
+           giveni={J\bibinitperiod}}}%
+        {{hash=7c3359ab31848716f805a5f1b8eff299}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Ke},
+           giveni={K\bibinitperiod}}}%
+        {{hash=78771590718c5848d06cefa69e0bb38d}{%
+           family={Cheng},
+           familyi={C\bibinitperiod},
+           given={Tianheng},
+           giveni={T\bibinitperiod}}}%
+        {{hash=d8ea617854d2fd06a4306c072661b6ec}{%
+           family={Jiang},
+           familyi={J\bibinitperiod},
+           given={Borui},
+           giveni={B\bibinitperiod}}}%
+        {{hash=760ddbbb39241c17c68646d8b18fe143}{%
+           family={Deng},
+           familyi={D\bibinitperiod},
+           given={Chaorui},
+           giveni={C\bibinitperiod}}}%
+        {{hash=f0e7d180081df6c4c59c600f7c044474}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Yang},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=7c3e7a7d9816c833c4d11cce8583b2cf}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Dong},
+           giveni={D\bibinitperiod}}}%
+        {{hash=af98612c629a6e4eac71f63040d8ebee}{%
+           family={Mu},
+           familyi={M\bibinitperiod},
+           given={Yadong},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=32e90a739d356bc8193f43c142aa0598}{%
+           family={Tan},
+           familyi={T\bibinitperiod},
+           given={Mingkui},
+           giveni={M\bibinitperiod}}}%
+        {{hash=1bd616b774bd66d7d77e025ac08c962d}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Xinggang},
+           giveni={X\bibinitperiod}}}%
+        {{hash=d2354226a305a694e082d0c47c299a00}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Wenyu},
+           giveni={W\bibinitperiod}}}%
+        {{hash=cffd355887e938e9121d9a52295539d9}{%
+           family={Xiao},
+           familyi={X\bibinitperiod},
+           given={Bin},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{39a99ef1be8bdddae38686a0699d5b28}
+      \strng{fullhash}{c16d99da6005e6bbe11665b39f0ce755}
+      \strng{bibnamehash}{39a99ef1be8bdddae38686a0699d5b28}
+      \strng{authorbibnamehash}{39a99ef1be8bdddae38686a0699d5b28}
+      \strng{authornamehash}{39a99ef1be8bdddae38686a0699d5b28}
+      \strng{authorfullhash}{c16d99da6005e6bbe11665b39f0ce755}
+      \field{extraname}{1}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Pattern Analysis and Machine Intelligence}
+      \field{number}{10}
+      \field{title}{Deep High-Resolution Representation Learning for Visual Recognition}
+      \field{volume}{43}
+      \field{year}{2021}
+      \field{pages}{3349\bibrangedash 3364}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1109/TPAMI.2020.2983686
+      \endverb
+    \endentry
+    \entry{zhou2017ade20k}{inproceedings}{}
+      \name{author}{6}{}{%
+        {{hash=c7cb7aa044ac5597397cceabad3765a3}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Bolei},
+           giveni={B\bibinitperiod}}}%
+        {{hash=0db445256963546f26ac7dc0d929265b}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Hang},
+           giveni={H\bibinitperiod}}}%
+        {{hash=dfa7417531574ca58c3e05ebbd3e7509}{%
+           family={Puig},
+           familyi={P\bibinitperiod},
+           given={Xavier},
+           giveni={X\bibinitperiod}}}%
+        {{hash=132467c4a712be4725c988c89c68a30e}{%
+           family={Fidler},
+           familyi={F\bibinitperiod},
+           given={Sanja},
+           giveni={S\bibinitperiod}}}%
+        {{hash=ddea0b88339c78afa08144e793b31c45}{%
+           family={Barriuso},
+           familyi={B\bibinitperiod},
+           given={Adela},
+           giveni={A\bibinitperiod}}}%
+        {{hash=2a80dd1cae02059e95bfed2f2715fd0a}{%
+           family={Torralba},
+           familyi={T\bibinitperiod},
+           given={Antonio},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{85a01c7844076348ef51e88248410965}
+      \strng{fullhash}{5949cce8587aaa584073114554b8cb7d}
+      \strng{bibnamehash}{5949cce8587aaa584073114554b8cb7d}
+      \strng{authorbibnamehash}{5949cce8587aaa584073114554b8cb7d}
+      \strng{authornamehash}{85a01c7844076348ef51e88248410965}
+      \strng{authorfullhash}{5949cce8587aaa584073114554b8cb7d}
+      \field{extraname}{1}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition}
+      \field{title}{Scene Parsing through ADE20K Dataset}
+      \field{year}{2017}
+      \field{pages}{633\bibrangedash 641}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1109/CVPR.2017.544
+      \endverb
+    \endentry
+    \entry{curless1996volumetric}{inproceedings}{}
+      \name{author}{2}{}{%
+        {{hash=7133c602cdd8e7ab92c7a3430532a3db}{%
+           family={Curless},
+           familyi={C\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod}}}%
+        {{hash=1315bf00f5fa82534be18df443fc255c}{%
+           family={Levoy},
+           familyi={L\bibinitperiod},
+           given={Marc},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{d2bd9cb83473491592f53726abee3705}
+      \strng{fullhash}{d2bd9cb83473491592f53726abee3705}
+      \strng{bibnamehash}{d2bd9cb83473491592f53726abee3705}
+      \strng{authorbibnamehash}{d2bd9cb83473491592f53726abee3705}
+      \strng{authornamehash}{d2bd9cb83473491592f53726abee3705}
+      \strng{authorfullhash}{d2bd9cb83473491592f53726abee3705}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 23rd Annual Conference on Computer Graphics and Interactive Techniques (SIGGRAPH)}
+      \field{title}{A Volumetric Method for Building Complex Models from Range Images}
+      \field{year}{1996}
+      \field{pages}{303\bibrangedash 312}
+      \range{pages}{10}
+    \endentry
+    \entry{oleynikova2017voxblox}{inproceedings}{}
+      \name{author}{5}{}{%
+        {{hash=60114eee586cdab541364741e4adaea1}{%
+           family={Oleynikova},
+           familyi={O\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod}}}%
+        {{hash=e16b1ade243d364a7f18ae7567bd0a61}{%
+           family={Taylor},
+           familyi={T\bibinitperiod},
+           given={Zachary},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=7df7382732115103788169d428df1777}{%
+           family={Fehr},
+           familyi={F\bibinitperiod},
+           given={Marius},
+           giveni={M\bibinitperiod}}}%
+        {{hash=6ee8958bbf32527489012d8ca7c95ee3}{%
+           family={Siegwart},
+           familyi={S\bibinitperiod},
+           given={Roland},
+           giveni={R\bibinitperiod}}}%
+        {{hash=86481b508a2ad389b40948bac9c23e65}{%
+           family={Nieto},
+           familyi={N\bibinitperiod},
+           given={Juan},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{af10b8d871931d69d47d7555e14e8efd}
+      \strng{fullhash}{f4cea12a183f179ae1ed4955eb0d3323}
+      \strng{bibnamehash}{f4cea12a183f179ae1ed4955eb0d3323}
+      \strng{authorbibnamehash}{f4cea12a183f179ae1ed4955eb0d3323}
+      \strng{authornamehash}{af10b8d871931d69d47d7555e14e8efd}
+      \strng{authorfullhash}{f4cea12a183f179ae1ed4955eb0d3323}
+      \field{extraname}{1}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)}
+      \field{title}{Voxblox: Incremental {3D} {E}uclidean Signed Distance Fields for On-Board {MAV} Planning}
+      \field{year}{2017}
+      \field{pages}{1366\bibrangedash 1373}
+      \range{pages}{8}
+    \endentry
+    \entry{choset2000hgvg}{article}{}
+      \name{author}{2}{}{%
+        {{hash=72811108dcbc25428de5c7e317f511ed}{%
+           family={Choset},
+           familyi={C\bibinitperiod},
+           given={Howie},
+           giveni={H\bibinitperiod}}}%
+        {{hash=0161338499d5ee0649028b46aeb5d203}{%
+           family={Burdick},
+           familyi={B\bibinitperiod},
+           given={Joel},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{9d08b4d3a6d565e6c18311a4988d3ee6}
+      \strng{fullhash}{9d08b4d3a6d565e6c18311a4988d3ee6}
+      \strng{bibnamehash}{9d08b4d3a6d565e6c18311a4988d3ee6}
+      \strng{authorbibnamehash}{9d08b4d3a6d565e6c18311a4988d3ee6}
+      \strng{authornamehash}{9d08b4d3a6d565e6c18311a4988d3ee6}
+      \strng{authorfullhash}{9d08b4d3a6d565e6c18311a4988d3ee6}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The International Journal of Robotics Research}
+      \field{number}{2}
+      \field{title}{Sensor-Based Exploration: The Hierarchical Generalized {V}oronoi Graph}
+      \field{volume}{19}
+      \field{year}{2000}
+      \field{pages}{96\bibrangedash 125}
+      \range{pages}{30}
+    \endentry
+    \entry{lau2013efficient}{article}{}
+      \name{author}{3}{}{%
+        {{hash=af2f9653681a5922c1b4413f50d1a55c}{%
+           family={Lau},
+           familyi={L\bibinitperiod},
+           given={Boris},
+           giveni={B\bibinitperiod}}}%
+        {{hash=c9982c017ac5af00b16d3591b1146044}{%
+           family={Sprunk},
+           familyi={S\bibinitperiod},
+           given={Christoph},
+           giveni={C\bibinitperiod}}}%
+        {{hash=98f4ab1bc2ac191d8f8a0651315ce9c0}{%
+           family={Burgard},
+           familyi={B\bibinitperiod},
+           given={Wolfram},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{1ea0180ec18d96ecc3a2eae595b8bdd0}
+      \strng{fullhash}{da65ab1273fd542412efd817c9947b92}
+      \strng{bibnamehash}{da65ab1273fd542412efd817c9947b92}
+      \strng{authorbibnamehash}{da65ab1273fd542412efd817c9947b92}
+      \strng{authornamehash}{1ea0180ec18d96ecc3a2eae595b8bdd0}
+      \strng{authorfullhash}{da65ab1273fd542412efd817c9947b92}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Robotics and Autonomous Systems}
+      \field{number}{10}
+      \field{title}{Efficient Grid-Based Spatial Representations for Robot Navigation in Dynamic Environments}
+      \field{volume}{61}
+      \field{year}{2013}
+      \field{pages}{1116\bibrangedash 1130}
+      \range{pages}{15}
+    \endentry
+    \entry{oleynikova2018sparse}{inproceedings}{}
+      \name{author}{4}{}{%
+        {{hash=60114eee586cdab541364741e4adaea1}{%
+           family={Oleynikova},
+           familyi={O\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod}}}%
+        {{hash=e16b1ade243d364a7f18ae7567bd0a61}{%
+           family={Taylor},
+           familyi={T\bibinitperiod},
+           given={Zachary},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=6ee8958bbf32527489012d8ca7c95ee3}{%
+           family={Siegwart},
+           familyi={S\bibinitperiod},
+           given={Roland},
+           giveni={R\bibinitperiod}}}%
+        {{hash=86481b508a2ad389b40948bac9c23e65}{%
+           family={Nieto},
+           familyi={N\bibinitperiod},
+           given={Juan},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{af10b8d871931d69d47d7555e14e8efd}
+      \strng{fullhash}{17d66b05b0d00b5c44a0e9241f3460e4}
+      \strng{bibnamehash}{17d66b05b0d00b5c44a0e9241f3460e4}
+      \strng{authorbibnamehash}{17d66b05b0d00b5c44a0e9241f3460e4}
+      \strng{authornamehash}{af10b8d871931d69d47d7555e14e8efd}
+      \strng{authorfullhash}{17d66b05b0d00b5c44a0e9241f3460e4}
+      \field{extraname}{2}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)}
+      \field{title}{Sparse {3D} Topological Graphs for Micro-Aerial Vehicle Planning}
+      \field{year}{2018}
+      \field{pages}{1\bibrangedash 9}
+      \range{pages}{9}
+    \endentry
+    \entry{newman2006modularity}{article}{}
+      \name{author}{1}{}{%
+        {{hash=214f45e2823b5430ca6f11c0fb3b6552}{%
+           family={Newman},
+           familyi={N\bibinitperiod},
+           given={Mark\bibnamedelimb E.\bibnamedelimi J.},
+           giveni={M\bibinitperiod\bibinitdelim E\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{214f45e2823b5430ca6f11c0fb3b6552}
+      \strng{fullhash}{214f45e2823b5430ca6f11c0fb3b6552}
+      \strng{bibnamehash}{214f45e2823b5430ca6f11c0fb3b6552}
+      \strng{authorbibnamehash}{214f45e2823b5430ca6f11c0fb3b6552}
+      \strng{authornamehash}{214f45e2823b5430ca6f11c0fb3b6552}
+      \strng{authorfullhash}{214f45e2823b5430ca6f11c0fb3b6552}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the National Academy of Sciences}
+      \field{number}{23}
+      \field{title}{Modularity and Community Structure in Networks}
+      \field{volume}{103}
+      \field{year}{2006}
+      \field{pages}{8577\bibrangedash 8582}
+      \range{pages}{6}
+    \endentry
+    \entry{kirillov2023segmentanything}{article}{}
+      \name{author}{12}{}{%
+        {{hash=28c5859f568975f174c8668976ed369d}{%
+           family={Kirillov},
+           familyi={K\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+        {{hash=190ac13c22d694c31877cdf31c0db652}{%
+           family={Mintun},
+           familyi={M\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod}}}%
+        {{hash=29e72fba9e2b3c5537682a7be7bc14e4}{%
+           family={Ravi},
+           familyi={R\bibinitperiod},
+           given={Nikhila},
+           giveni={N\bibinitperiod}}}%
+        {{hash=326137dec73ca7ba28f804a81dd26892}{%
+           family={Mao},
+           familyi={M\bibinitperiod},
+           given={Hanzi},
+           giveni={H\bibinitperiod}}}%
+        {{hash=026df7884d750eef80a162ac4d80a24d}{%
+           family={Rolland},
+           familyi={R\bibinitperiod},
+           given={Chloe},
+           giveni={C\bibinitperiod}}}%
+        {{hash=34706d6f5a4acd2ebc4ccdc87ff94abf}{%
+           family={Gustafson},
+           familyi={G\bibinitperiod},
+           given={Laura},
+           giveni={L\bibinitperiod}}}%
+        {{hash=67a93f2daf98d4f31676c25eda4c18e7}{%
+           family={Xiao},
+           familyi={X\bibinitperiod},
+           given={Tete},
+           giveni={T\bibinitperiod}}}%
+        {{hash=259dade43a9cc48bae8dab29de90785d}{%
+           family={Whitehead},
+           familyi={W\bibinitperiod},
+           given={Spencer},
+           giveni={S\bibinitperiod}}}%
+        {{hash=963e9b2526a7150c418b4e9e9d19a82f}{%
+           family={Berg},
+           familyi={B\bibinitperiod},
+           given={Alexander\bibnamedelima C.},
+           giveni={A\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=ded9c87ea6ee89a4e33bfa0830f0231a}{%
+           family={Lo},
+           familyi={L\bibinitperiod},
+           given={Wan-Yen},
+           giveni={W\bibinithyphendelim Y\bibinitperiod}}}%
+        {{hash=ecd149fdcb3e0503881d49e545744c3d}{%
+           family={Dollár},
+           familyi={D\bibinitperiod},
+           given={Piotr},
+           giveni={P\bibinitperiod}}}%
+        {{hash=bd5dadbe57bedc5957c19a3154c4d424}{%
+           family={Girshick},
+           familyi={G\bibinitperiod},
+           given={Ross},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{ae3509cef74d700bc72e166cef519778}
+      \strng{fullhash}{35aa6f56cd021270d387680af0c2260a}
+      \strng{bibnamehash}{ae3509cef74d700bc72e166cef519778}
+      \strng{authorbibnamehash}{ae3509cef74d700bc72e166cef519778}
+      \strng{authornamehash}{ae3509cef74d700bc72e166cef519778}
+      \strng{authorfullhash}{35aa6f56cd021270d387680af0c2260a}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.CV}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{arXiv preprint arXiv:2304.02643}
+      \field{title}{Segment Anything}
+      \field{year}{2023}
+      \verb{eprint}
+      \verb 2304.02643
+      \endverb
+    \endentry
+    \entry{fastapi_docs}{online}{}
+      \name{author}{1}{}{%
+        {{hash=f275f2a55ee4abdf8875dce6987e2f5f}{%
+           family={{FastAPI}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{f275f2a55ee4abdf8875dce6987e2f5f}
+      \strng{fullhash}{f275f2a55ee4abdf8875dce6987e2f5f}
+      \strng{bibnamehash}{f275f2a55ee4abdf8875dce6987e2f5f}
+      \strng{authorbibnamehash}{f275f2a55ee4abdf8875dce6987e2f5f}
+      \strng{authornamehash}{f275f2a55ee4abdf8875dce6987e2f5f}
+      \strng{authorfullhash}{f275f2a55ee4abdf8875dce6987e2f5f}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{FastAPI Documentation}
+      \field{urlday}{28}
+      \field{urlmonth}{5}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://fastapi.tiangolo.com/
+      \endverb
+      \verb{url}
+      \verb https://fastapi.tiangolo.com/
+      \endverb
+    \endentry
+    \entry{nanosam2023}{online}{}
+      \name{author}{1}{}{%
+        {{hash=8eded225ab18d718e8607ff5e0101ebf}{%
+           family={{NVIDIA-AI-IOT}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{8eded225ab18d718e8607ff5e0101ebf}
+      \strng{fullhash}{8eded225ab18d718e8607ff5e0101ebf}
+      \strng{bibnamehash}{8eded225ab18d718e8607ff5e0101ebf}
+      \strng{authorbibnamehash}{8eded225ab18d718e8607ff5e0101ebf}
+      \strng{authornamehash}{8eded225ab18d718e8607ff5e0101ebf}
+      \strng{authorfullhash}{8eded225ab18d718e8607ff5e0101ebf}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{NanoSAM: A Distilled Segment Anything Model for Real-Time Inference on NVIDIA Jetson}
+      \field{urlday}{2}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://github.com/NVIDIA-AI-IOT/nanosam
+      \endverb
+      \verb{url}
+      \verb https://github.com/NVIDIA-AI-IOT/nanosam
+      \endverb
+    \endentry
+    \entry{nvidia_tensorrt}{online}{}
+      \name{author}{1}{}{%
+        {{hash=a2fe9051fe051f819bd739ef3e340377}{%
+           family={{NVIDIA}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{fullhash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{bibnamehash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{authorbibnamehash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{authornamehash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{authorfullhash}{a2fe9051fe051f819bd739ef3e340377}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{NVIDIA TensorRT Documentation}
+      \field{urlday}{2}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://docs.nvidia.com/deeplearning/tensorrt/
+      \endverb
+      \verb{url}
+      \verb https://docs.nvidia.com/deeplearning/tensorrt/
+      \endverb
+    \endentry
+    \entry{dosovitskiy2021vit}{inproceedings}{}
+      \name{author}{12}{}{%
+        {{hash=72308762399d6ab62bbd9391c64c7bfd}{%
+           family={Dosovitskiy},
+           familyi={D\bibinitperiod},
+           given={Alexey},
+           giveni={A\bibinitperiod}}}%
+        {{hash=836254958eac09b30d45dd67a75ce4fa}{%
+           family={Beyer},
+           familyi={B\bibinitperiod},
+           given={Lucas},
+           giveni={L\bibinitperiod}}}%
+        {{hash=6807e3c00242c6bf6a3179905040471b}{%
+           family={Kolesnikov},
+           familyi={K\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+        {{hash=b398fca6879fde89a032b8e7de2f26b5}{%
+           family={Weissenborn},
+           familyi={W\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod}}}%
+        {{hash=00b950307c7d096765bb6df00c7c5c3a}{%
+           family={Zhai},
+           familyi={Z\bibinitperiod},
+           given={Xiaohua},
+           giveni={X\bibinitperiod}}}%
+        {{hash=1a47640139e63b9b5969c969dfe95def}{%
+           family={Unterthiner},
+           familyi={U\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=965baf6fa5686a42b1564330c5e11f2f}{%
+           family={Dehghani},
+           familyi={D\bibinitperiod},
+           given={Mostafa},
+           giveni={M\bibinitperiod}}}%
+        {{hash=06829adce8713f0ace444279dcd7328f}{%
+           family={Minderer},
+           familyi={M\bibinitperiod},
+           given={Matthias},
+           giveni={M\bibinitperiod}}}%
+        {{hash=c95269b4a2e23e1e526be521c7ec6ad4}{%
+           family={Heigold},
+           familyi={H\bibinitperiod},
+           given={Georg},
+           giveni={G\bibinitperiod}}}%
+        {{hash=450963f966620925cb8fecd32f7a6ee1}{%
+           family={Gelly},
+           familyi={G\bibinitperiod},
+           given={Sylvain},
+           giveni={S\bibinitperiod}}}%
+        {{hash=831027ee0ebf22375e2a86afc1881909}{%
+           family={Uszkoreit},
+           familyi={U\bibinitperiod},
+           given={Jakob},
+           giveni={J\bibinitperiod}}}%
+        {{hash=493a532418540859dca92cf3b579de2a}{%
+           family={Houlsby},
+           familyi={H\bibinitperiod},
+           given={Neil},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{d96316bc7578db680aba71d4226354c8}
+      \strng{fullhash}{b8c06eaeb698f61fc96ff3e5570552ec}
+      \strng{bibnamehash}{d96316bc7578db680aba71d4226354c8}
+      \strng{authorbibnamehash}{d96316bc7578db680aba71d4226354c8}
+      \strng{authornamehash}{d96316bc7578db680aba71d4226354c8}
+      \strng{authorfullhash}{b8c06eaeb698f61fc96ff3e5570552ec}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Learning Representations}
+      \field{title}{An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale}
+      \field{year}{2021}
+    \endentry
+    \entry{he2022mae}{inproceedings}{}
+      \name{author}{6}{}{%
+        {{hash=6b4b60e909e78633945f3f9c9dc83e01}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={Kaiming},
+           giveni={K\bibinitperiod}}}%
+        {{hash=ce10870c303bf2f78994acd2df305b39}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Xinlei},
+           giveni={X\bibinitperiod}}}%
+        {{hash=843b6293b24d49cdfdcda48e1ccd7eb3}{%
+           family={Xie},
+           familyi={X\bibinitperiod},
+           given={Saining},
+           giveni={S\bibinitperiod}}}%
+        {{hash=46e2e0b282bd98dcc736b344f4c7274f}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Yanghao},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=ecd149fdcb3e0503881d49e545744c3d}{%
+           family={Dollár},
+           familyi={D\bibinitperiod},
+           given={Piotr},
+           giveni={P\bibinitperiod}}}%
+        {{hash=bd5dadbe57bedc5957c19a3154c4d424}{%
+           family={Girshick},
+           familyi={G\bibinitperiod},
+           given={Ross},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{6edb98fe38401d2fe4a026f5ce6e8451}
+      \strng{fullhash}{720293b27fe84a23031231f283c72cd1}
+      \strng{bibnamehash}{720293b27fe84a23031231f283c72cd1}
+      \strng{authorbibnamehash}{720293b27fe84a23031231f283c72cd1}
+      \strng{authornamehash}{6edb98fe38401d2fe4a026f5ce6e8451}
+      \strng{authorfullhash}{720293b27fe84a23031231f283c72cd1}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition}
+      \field{title}{Masked Autoencoders Are Scalable Vision Learners}
+      \field{year}{2022}
+      \field{pages}{16000\bibrangedash 16009}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1109/CVPR52688.2022.01553
+      \endverb
+    \endentry
+    \entry{neubeck2006nms}{inproceedings}{}
+      \name{author}{2}{}{%
+        {{hash=e76c174713bcaeb576fbb6784aaabbd0}{%
+           family={Neubeck},
+           familyi={N\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+        {{hash=d3bc7b9be5061411a87f19fcdf39499c}{%
+           family={Van\bibnamedelima Gool},
+           familyi={V\bibinitperiod\bibinitdelim G\bibinitperiod},
+           given={Luc},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{1b4240bc6389f6f9c5f01be7f7f43d9f}
+      \strng{fullhash}{1b4240bc6389f6f9c5f01be7f7f43d9f}
+      \strng{bibnamehash}{1b4240bc6389f6f9c5f01be7f7f43d9f}
+      \strng{authorbibnamehash}{1b4240bc6389f6f9c5f01be7f7f43d9f}
+      \strng{authornamehash}{1b4240bc6389f6f9c5f01be7f7f43d9f}
+      \strng{authorfullhash}{1b4240bc6389f6f9c5f01be7f7f43d9f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{18th International Conference on Pattern Recognition (ICPR)}
+      \field{title}{Efficient Non-Maximum Suppression}
+      \field{volume}{3}
+      \field{year}{2006}
+      \field{pages}{850\bibrangedash 855}
+      \range{pages}{6}
+    \endentry
+    \entry{hinton2015distilling}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{hash=9a8750ccdb2a4cf14d2655face1ce016}{%
+           family={Hinton},
+           familyi={H\bibinitperiod},
+           given={Geoffrey},
+           giveni={G\bibinitperiod}}}%
+        {{hash=494b568c5dc85ba8f3f409635f9c5f25}{%
+           family={Vinyals},
+           familyi={V\bibinitperiod},
+           given={Oriol},
+           giveni={O\bibinitperiod}}}%
+        {{hash=62f954323339abeba6c6a240e9d2855b}{%
+           family={Dean},
+           familyi={D\bibinitperiod},
+           given={Jeff},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{394c7f90c50c43b0c3394f0b9f423e53}
+      \strng{fullhash}{ffe4fa3a93a3b1a8ca1d3c8b76f864d7}
+      \strng{bibnamehash}{ffe4fa3a93a3b1a8ca1d3c8b76f864d7}
+      \strng{authorbibnamehash}{ffe4fa3a93a3b1a8ca1d3c8b76f864d7}
+      \strng{authornamehash}{394c7f90c50c43b0c3394f0b9f423e53}
+      \strng{authorfullhash}{ffe4fa3a93a3b1a8ca1d3c8b76f864d7}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{NIPS Deep Learning and Representation Learning Workshop}
+      \field{note}{arXiv:1503.02531}
+      \field{title}{Distilling the Knowledge in a Neural Network}
+      \field{year}{2015}
+    \endentry
+    \entry{zhang2023mobilesam}{article}{}
+      \name{author}{7}{}{%
+        {{hash=77f0a61ba401854fbe2b7df8736eb027}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Chaoning},
+           giveni={C\bibinitperiod}}}%
+        {{hash=7a4eef6cf3355871710102871c99449a}{%
+           family={Han},
+           familyi={H\bibinitperiod},
+           given={Dongshen},
+           giveni={D\bibinitperiod}}}%
+        {{hash=2addc56ce0ea3a8fc05ff9b0995f74f4}{%
+           family={Qiao},
+           familyi={Q\bibinitperiod},
+           given={Yu},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=90b8f38847a1128cf06f8af0d166c676}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Jung\bibnamedelima Uk},
+           giveni={J\bibinitperiod\bibinitdelim U\bibinitperiod}}}%
+        {{hash=5bfbcf48af7589ba2b4b23308789e5a0}{%
+           family={Bae},
+           familyi={B\bibinitperiod},
+           given={Sung-Ho},
+           giveni={S\bibinithyphendelim H\bibinitperiod}}}%
+        {{hash=9feed55707aa8d11726b5ff7c7dff935}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Seungkyu},
+           giveni={S\bibinitperiod}}}%
+        {{hash=1383f5ef4e6c3639dc82c6aa8af308d7}{%
+           family={Hong},
+           familyi={H\bibinitperiod},
+           given={Choong\bibnamedelima Seon},
+           giveni={C\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{b2d6324b7e4b443e3930ae6ae0e7ad13}
+      \strng{fullhash}{32eb20e4a8403965e36ab3c0cba3da57}
+      \strng{bibnamehash}{32eb20e4a8403965e36ab3c0cba3da57}
+      \strng{authorbibnamehash}{32eb20e4a8403965e36ab3c0cba3da57}
+      \strng{authornamehash}{b2d6324b7e4b443e3930ae6ae0e7ad13}
+      \strng{authorfullhash}{32eb20e4a8403965e36ab3c0cba3da57}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2306.14289}
+      \field{title}{Faster Segment Anything: Towards Lightweight {SAM} for Mobile Applications}
+      \field{year}{2023}
+    \endentry
+    \entry{wu2022tinyvit}{inproceedings}{}
+      \name{author}{7}{}{%
+        {{hash=e0f5de26f902914a9705a02d3e483547}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Kan},
+           giveni={K\bibinitperiod}}}%
+        {{hash=17e5e00513416acf3257e634741f69d6}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Jinnian},
+           giveni={J\bibinitperiod}}}%
+        {{hash=195e1728bb598264a7a3e15c5b1f612f}{%
+           family={Peng},
+           familyi={P\bibinitperiod},
+           given={Houwen},
+           giveni={H\bibinitperiod}}}%
+        {{hash=1abb7f4e37e5ea4c1296b92783437793}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Mengchen},
+           giveni={M\bibinitperiod}}}%
+        {{hash=cffd355887e938e9121d9a52295539d9}{%
+           family={Xiao},
+           familyi={X\bibinitperiod},
+           given={Bin},
+           giveni={B\bibinitperiod}}}%
+        {{hash=145599e554d3bdc4b21bab4b5d1cce69}{%
+           family={Fu},
+           familyi={F\bibinitperiod},
+           given={Jianlong},
+           giveni={J\bibinitperiod}}}%
+        {{hash=7ed744adcf585a5b4419133e7134732a}{%
+           family={Yuan},
+           familyi={Y\bibinitperiod},
+           given={Lu},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{5787777f45a24870423cfa4c9aa446c2}
+      \strng{fullhash}{423899383cf07a47bef84f880cf3cbf3}
+      \strng{bibnamehash}{423899383cf07a47bef84f880cf3cbf3}
+      \strng{authorbibnamehash}{423899383cf07a47bef84f880cf3cbf3}
+      \strng{authornamehash}{5787777f45a24870423cfa4c9aa446c2}
+      \strng{authorfullhash}{423899383cf07a47bef84f880cf3cbf3}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{European Conference on Computer Vision}
+      \field{title}{{TinyViT}: Fast Pretraining Distillation for Small Vision Transformers}
+      \field{year}{2022}
+      \field{pages}{68\bibrangedash 85}
+      \range{pages}{18}
+    \endentry
+    \entry{he2016resnet}{inproceedings}{}
+      \name{author}{4}{}{%
+        {{hash=6b4b60e909e78633945f3f9c9dc83e01}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={Kaiming},
+           giveni={K\bibinitperiod}}}%
+        {{hash=5e72bc22dbcf0984c6d113d280e36990}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Xiangyu},
+           giveni={X\bibinitperiod}}}%
+        {{hash=bb295293acacd54387339079ebbe4ead}{%
+           family={Ren},
+           familyi={R\bibinitperiod},
+           given={Shaoqing},
+           giveni={S\bibinitperiod}}}%
+        {{hash=f85751488058842b5777c7b4074077b5}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Jian},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{6edb98fe38401d2fe4a026f5ce6e8451}
+      \strng{fullhash}{42c4b52dc3a62cebabbc11c73e1afb53}
+      \strng{bibnamehash}{42c4b52dc3a62cebabbc11c73e1afb53}
+      \strng{authorbibnamehash}{42c4b52dc3a62cebabbc11c73e1afb53}
+      \strng{authornamehash}{6edb98fe38401d2fe4a026f5ce6e8451}
+      \strng{authorfullhash}{42c4b52dc3a62cebabbc11c73e1afb53}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition}
+      \field{title}{Deep Residual Learning for Image Recognition}
+      \field{year}{2016}
+      \field{pages}{770\bibrangedash 778}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1109/CVPR.2016.90
+      \endverb
+    \endentry
+    \entry{lin2014coco}{inproceedings}{}
+      \name{author}{8}{}{%
+        {{hash=08f925fe4692d130a1d7cb7d94483351}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Tsung-Yi},
+           giveni={T\bibinithyphendelim Y\bibinitperiod}}}%
+        {{hash=d980bc6930f008a0fb5fa667785f2309}{%
+           family={Maire},
+           familyi={M\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=044d1db5259b74e4975282f599d8e767}{%
+           family={Belongie},
+           familyi={B\bibinitperiod},
+           given={Serge},
+           giveni={S\bibinitperiod}}}%
+        {{hash=797fc3624ba315db58eef7279ace5bf3}{%
+           family={Hays},
+           familyi={H\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod}}}%
+        {{hash=e52876f830a8a20786ff3e4d7dd6f083}{%
+           family={Perona},
+           familyi={P\bibinitperiod},
+           given={Pietro},
+           giveni={P\bibinitperiod}}}%
+        {{hash=aedcd3831845183e070aef16857d83ea}{%
+           family={Ramanan},
+           familyi={R\bibinitperiod},
+           given={Deva},
+           giveni={D\bibinitperiod}}}%
+        {{hash=ecd149fdcb3e0503881d49e545744c3d}{%
+           family={Dollár},
+           familyi={D\bibinitperiod},
+           given={Piotr},
+           giveni={P\bibinitperiod}}}%
+        {{hash=0eae2d56a9cbb037c64028d6573877a7}{%
+           family={Zitnick},
+           familyi={Z\bibinitperiod},
+           given={C.\bibnamedelimi Lawrence},
+           giveni={C\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \strng{namehash}{3b7e00bc88d7aca4d4d5ddb8c252e36c}
+      \strng{fullhash}{efa664e154982dfbb2d86b95a77d1448}
+      \strng{bibnamehash}{efa664e154982dfbb2d86b95a77d1448}
+      \strng{authorbibnamehash}{efa664e154982dfbb2d86b95a77d1448}
+      \strng{authornamehash}{3b7e00bc88d7aca4d4d5ddb8c252e36c}
+      \strng{authorfullhash}{efa664e154982dfbb2d86b95a77d1448}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{European Conference on Computer Vision}
+      \field{title}{Microsoft {COCO}: Common Objects in Context}
+      \field{year}{2014}
+      \field{pages}{740\bibrangedash 755}
+      \range{pages}{16}
+    \endentry
+    \entry{huber1964robust}{article}{}
+      \name{author}{1}{}{%
+        {{hash=2e7489c001c33b64b64d65458065bd5c}{%
+           family={Huber},
+           familyi={H\bibinitperiod},
+           given={Peter\bibnamedelima J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{2e7489c001c33b64b64d65458065bd5c}
+      \strng{fullhash}{2e7489c001c33b64b64d65458065bd5c}
+      \strng{bibnamehash}{2e7489c001c33b64b64d65458065bd5c}
+      \strng{authorbibnamehash}{2e7489c001c33b64b64d65458065bd5c}
+      \strng{authornamehash}{2e7489c001c33b64b64d65458065bd5c}
+      \strng{authorfullhash}{2e7489c001c33b64b64d65458065bd5c}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Annals of Mathematical Statistics}
+      \field{number}{1}
+      \field{title}{Robust Estimation of a Location Parameter}
+      \field{volume}{35}
+      \field{year}{1964}
+      \field{pages}{73\bibrangedash 101}
+      \range{pages}{29}
+    \endentry
+    \entry{nvidia_jetson_orin}{online}{}
+      \name{author}{1}{}{%
+        {{hash=a2fe9051fe051f819bd739ef3e340377}{%
+           family={{NVIDIA}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{fullhash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{bibnamehash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{authorbibnamehash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{authornamehash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{authorfullhash}{a2fe9051fe051f819bd739ef3e340377}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Jetson AGX Orin for Next-Gen Robotics}
+      \field{urlday}{1}
+      \field{urlmonth}{6}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/
+      \endverb
+      \verb{url}
+      \verb https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/
+      \endverb
+    \endentry
+    \entry{mccormac2018fusion}{inproceedings}{}
+      \name{author}{5}{}{%
+        {{hash=42b6d052fcc82298381923403dd954e5}{%
+           family={McCormac},
+           familyi={M\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod}}}%
+        {{hash=360c9a1b28da5fff1f26ceb4e4f7a19e}{%
+           family={Clark},
+           familyi={C\bibinitperiod},
+           given={Ronald},
+           giveni={R\bibinitperiod}}}%
+        {{hash=f1435bb9c30ae81b29d01029941e7068}{%
+           family={Bloesch},
+           familyi={B\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=6800da0b1eba1591ea0c413f8efceae3}{%
+           family={Davison},
+           familyi={D\bibinitperiod},
+           given={Andrew\bibnamedelima J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=25564f7f36f46be27f7326210cc5c2ad}{%
+           family={Leutenegger},
+           familyi={L\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{e49f5454d7671a5a6aed1b3321fcc7b4}
+      \strng{fullhash}{ab1ecb77b6921fc1f57279cb4cb44654}
+      \strng{bibnamehash}{ab1ecb77b6921fc1f57279cb4cb44654}
+      \strng{authorbibnamehash}{ab1ecb77b6921fc1f57279cb4cb44654}
+      \strng{authornamehash}{e49f5454d7671a5a6aed1b3321fcc7b4}
+      \strng{authorfullhash}{ab1ecb77b6921fc1f57279cb4cb44654}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2018 International Conference on 3D Vision (3DV)}
+      \field{title}{Fusion++: Volumetric Object-Level SLAM}
+      \field{year}{2018}
+      \field{pages}{32\bibrangedash 41}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1109/3DV.2018.00015
+      \endverb
+    \endentry
+    \entry{he2017maskrcnn}{inproceedings}{}
+      \name{author}{4}{}{%
+        {{hash=6b4b60e909e78633945f3f9c9dc83e01}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={Kaiming},
+           giveni={K\bibinitperiod}}}%
+        {{hash=6e67eba235a8cccf3a69b746a53d5722}{%
+           family={Gkioxari},
+           familyi={G\bibinitperiod},
+           given={Georgia},
+           giveni={G\bibinitperiod}}}%
+        {{hash=ecd149fdcb3e0503881d49e545744c3d}{%
+           family={Dollár},
+           familyi={D\bibinitperiod},
+           given={Piotr},
+           giveni={P\bibinitperiod}}}%
+        {{hash=bd5dadbe57bedc5957c19a3154c4d424}{%
+           family={Girshick},
+           familyi={G\bibinitperiod},
+           given={Ross},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{6edb98fe38401d2fe4a026f5ce6e8451}
+      \strng{fullhash}{25317aa10282a4a31c271050ed66c455}
+      \strng{bibnamehash}{25317aa10282a4a31c271050ed66c455}
+      \strng{authorbibnamehash}{25317aa10282a4a31c271050ed66c455}
+      \strng{authornamehash}{6edb98fe38401d2fe4a026f5ce6e8451}
+      \strng{authorfullhash}{25317aa10282a4a31c271050ed66c455}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE International Conference on Computer Vision (ICCV)}
+      \field{title}{Mask {R-CNN}}
+      \field{year}{2017}
+      \field{pages}{2961\bibrangedash 2969}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1109/ICCV.2017.322
+      \endverb
+    \endentry
+    \entry{liu2023llava}{inproceedings}{}
+      \name{author}{4}{}{%
+        {{hash=a580d4b27cb901a9aa355d400bd9c16e}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Haotian},
+           giveni={H\bibinitperiod}}}%
+        {{hash=307cd2ff14b0ecd5a0ae2ca42e7c71b2}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Chunyuan},
+           giveni={C\bibinitperiod}}}%
+        {{hash=8b8f0b5eb82125a35828b30dbefc78ef}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Qingyang},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=0058780d2044b7ad95d263c45e1a1b15}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Yong\bibnamedelima Jae},
+           giveni={Y\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \strng{namehash}{5210b7379e6d782545413890e930fb8d}
+      \strng{fullhash}{6db541ecf0741fe14b8b2a6452dc056f}
+      \strng{bibnamehash}{6db541ecf0741fe14b8b2a6452dc056f}
+      \strng{authorbibnamehash}{6db541ecf0741fe14b8b2a6452dc056f}
+      \strng{authornamehash}{5210b7379e6d782545413890e930fb8d}
+      \strng{authorfullhash}{6db541ecf0741fe14b8b2a6452dc056f}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Advances in Neural Information Processing Systems}
+      \field{title}{Visual Instruction Tuning}
+      \field{volume}{36}
+      \field{year}{2023}
+    \endentry
+    \entry{brown2020fewshot}{inproceedings}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{hash=7c16e8d36475e58d4f2d161e6ecb7704}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={Tom\bibnamedelima B.},
+           giveni={T\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=d4543c3bcd6aaf414da4296b349603e5}{%
+           family={Mann},
+           familyi={M\bibinitperiod},
+           given={Benjamin},
+           giveni={B\bibinitperiod}}}%
+        {{hash=9ac58bd43db2434e8e1ffd6182c3fcda}{%
+           family={Ryder},
+           familyi={R\bibinitperiod},
+           given={Nick},
+           giveni={N\bibinitperiod}}}%
+        {{hash=9ed243177743da3e650f1cff6376bb3c}{%
+           family={Subbiah},
+           familyi={S\bibinitperiod},
+           given={Melanie},
+           giveni={M\bibinitperiod}}}%
+        {{hash=9e85370e215d552f72c95a2b63a37802}{%
+           family={Kaplan},
+           familyi={K\bibinitperiod},
+           given={Jared},
+           giveni={J\bibinitperiod}}}%
+        {{hash=4164e43d8cf919f5e3f8d80f5ea23f36}{%
+           family={Dhariwal},
+           familyi={D\bibinitperiod},
+           given={Prafulla},
+           giveni={P\bibinitperiod}}}%
+        {{hash=4ca421ceeb5b516dd8fc64bea5a23f2a}{%
+           family={Neelakantan},
+           familyi={N\bibinitperiod},
+           given={Arvind},
+           giveni={A\bibinitperiod}}}%
+        {{hash=ab5d7d7b9cfeaad635c4a60e8950d7dd}{%
+           family={Shyam},
+           familyi={S\bibinitperiod},
+           given={Pranav},
+           giveni={P\bibinitperiod}}}%
+        {{hash=3c1d9a663596faaf544c1a65aac581be}{%
+           family={Sastry},
+           familyi={S\bibinitperiod},
+           given={Girish},
+           giveni={G\bibinitperiod}}}%
+        {{hash=1e84eff933be9f4887bf369cf181bf12}{%
+           family={Askell},
+           familyi={A\bibinitperiod},
+           given={Amanda},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{0884233a667161739ddd01569813457f}
+      \strng{fullhash}{7461595e3e0fb4884afbe72c86096e60}
+      \strng{bibnamehash}{7461595e3e0fb4884afbe72c86096e60}
+      \strng{authorbibnamehash}{7461595e3e0fb4884afbe72c86096e60}
+      \strng{authornamehash}{0884233a667161739ddd01569813457f}
+      \strng{authorfullhash}{7461595e3e0fb4884afbe72c86096e60}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Advances in Neural Information Processing Systems}
+      \field{title}{Language Models are Few-Shot Learners}
+      \field{volume}{33}
+      \field{year}{2020}
+      \field{pages}{1877\bibrangedash 1901}
+      \range{pages}{25}
+    \endentry
+    \entry{radford2021clip}{inproceedings}{}
+      \name{author}{12}{}{%
+        {{hash=a812c46caad94fc8701be37871f303ba}{%
+           family={Radford},
+           familyi={R\bibinitperiod},
+           given={Alec},
+           giveni={A\bibinitperiod}}}%
+        {{hash=37a96525bc70870f8509160f7eccf4b7}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Jong\bibnamedelima Wook},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=4d5d078d439e163a02d9d1ba0002bb12}{%
+           family={Hallacy},
+           familyi={H\bibinitperiod},
+           given={Chris},
+           giveni={C\bibinitperiod}}}%
+        {{hash=82063a12702e7b2c026ae0ff03b8f102}{%
+           family={Ramesh},
+           familyi={R\bibinitperiod},
+           given={Aditya},
+           giveni={A\bibinitperiod}}}%
+        {{hash=e5e3e996c0a95da7e97cae269822bbef}{%
+           family={Goh},
+           familyi={G\bibinitperiod},
+           given={Gabriel},
+           giveni={G\bibinitperiod}}}%
+        {{hash=abe4801e322e893b23785fd6d0800b5c}{%
+           family={Agarwal},
+           familyi={A\bibinitperiod},
+           given={Sandhini},
+           giveni={S\bibinitperiod}}}%
+        {{hash=3c1d9a663596faaf544c1a65aac581be}{%
+           family={Sastry},
+           familyi={S\bibinitperiod},
+           given={Girish},
+           giveni={G\bibinitperiod}}}%
+        {{hash=1e84eff933be9f4887bf369cf181bf12}{%
+           family={Askell},
+           familyi={A\bibinitperiod},
+           given={Amanda},
+           giveni={A\bibinitperiod}}}%
+        {{hash=2321e04943bcadb0275819652b980521}{%
+           family={Mishkin},
+           familyi={M\bibinitperiod},
+           given={Pamela},
+           giveni={P\bibinitperiod}}}%
+        {{hash=1480c861b1a73e1d1de1b227e985b179}{%
+           family={Clark},
+           familyi={C\bibinitperiod},
+           given={Jack},
+           giveni={J\bibinitperiod}}}%
+        {{hash=c3a5cc5e520e0d1a9f8bbf377c74cd27}{%
+           family={Krueger},
+           familyi={K\bibinitperiod},
+           given={Gretchen},
+           giveni={G\bibinitperiod}}}%
+        {{hash=8d569d1d5b8b5a7836017a98b430f959}{%
+           family={Sutskever},
+           familyi={S\bibinitperiod},
+           given={Ilya},
+           giveni={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{ca3baa5a22057195db1c71be39b4c922}
+      \strng{fullhash}{de02402f48bd17333411ead3b5ca6de9}
+      \strng{bibnamehash}{ca3baa5a22057195db1c71be39b4c922}
+      \strng{authorbibnamehash}{ca3baa5a22057195db1c71be39b4c922}
+      \strng{authornamehash}{ca3baa5a22057195db1c71be39b4c922}
+      \strng{authorfullhash}{de02402f48bd17333411ead3b5ca6de9}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 38th International Conference on Machine Learning}
+      \field{series}{Proceedings of Machine Learning Research}
+      \field{title}{Learning Transferable Visual Models From Natural Language Supervision}
+      \field{volume}{139}
+      \field{year}{2021}
+      \field{pages}{8748\bibrangedash 8763}
+      \range{pages}{16}
+    \endentry
+    \entry{li2023pope}{inproceedings}{}
+      \name{author}{6}{}{%
+        {{hash=de4f40f58ec11067811bb3cfff116450}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Yifan},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=8b52fd6470026437f20bf1d0e1302c61}{%
+           family={Du},
+           familyi={D\bibinitperiod},
+           given={Yifan},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=09d5d500b34786c94a128e6f131300c6}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Kun},
+           giveni={K\bibinitperiod}}}%
+        {{hash=8c602984748ea7ccc520193ced210fe2}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Jinpeng},
+           giveni={J\bibinitperiod}}}%
+        {{hash=64942cca497eff6cd6c5b264afdc5dd6}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Wayne\bibnamedelima Xin},
+           giveni={W\bibinitperiod\bibinitdelim X\bibinitperiod}}}%
+        {{hash=5ff29ba5ea8e6fdd73a84f998eec45f2}{%
+           family={Wen},
+           familyi={W\bibinitperiod},
+           given={Ji-Rong},
+           giveni={J\bibinithyphendelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{51ca83bc59b12812521232bca74598a1}
+      \strng{fullhash}{35e916dbf0f2eac558ccf05b76b6fb55}
+      \strng{bibnamehash}{35e916dbf0f2eac558ccf05b76b6fb55}
+      \strng{authorbibnamehash}{35e916dbf0f2eac558ccf05b76b6fb55}
+      \strng{authornamehash}{51ca83bc59b12812521232bca74598a1}
+      \strng{authorfullhash}{35e916dbf0f2eac558ccf05b76b6fb55}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing}
+      \field{title}{Evaluating Object Hallucination in Large Vision-Language Models}
+      \field{year}{2023}
+      \field{pages}{292\bibrangedash 305}
+      \range{pages}{14}
+    \endentry
+    \entry{xiong2024uncertainty}{inproceedings}{}
+      \name{author}{7}{}{%
+        {{hash=c6fc8978db42ed2a39aed9ee5e002ffb}{%
+           family={Xiong},
+           familyi={X\bibinitperiod},
+           given={Miao},
+           giveni={M\bibinitperiod}}}%
+        {{hash=ed366d1e427ae77f2ebc1a184bf85dcb}{%
+           family={Hu},
+           familyi={H\bibinitperiod},
+           given={Zhiyuan},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=bb8ec0d106efdfe2df3eb5baae20a610}{%
+           family={Lu},
+           familyi={L\bibinitperiod},
+           given={Xinyang},
+           giveni={X\bibinitperiod}}}%
+        {{hash=7c067c709e7a1f9fed426206033b51d5}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Yifei},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=f0ae8cd7eb0b07fe71e1654376c0fc0e}{%
+           family={Fu},
+           familyi={F\bibinitperiod},
+           given={Jie},
+           giveni={J\bibinitperiod}}}%
+        {{hash=2883148bd3351a45d72c69b1a91dbd79}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={Junxian},
+           giveni={J\bibinitperiod}}}%
+        {{hash=b5c2ebc85fb8cba01d66e9eaaae19fd1}{%
+           family={Hooi},
+           familyi={H\bibinitperiod},
+           given={Bryan},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{013ba0b2a1af0ba7815401fbfb638dc6}
+      \strng{fullhash}{3c4617aa3cb2a4d7072c74c110d6381a}
+      \strng{bibnamehash}{3c4617aa3cb2a4d7072c74c110d6381a}
+      \strng{authorbibnamehash}{3c4617aa3cb2a4d7072c74c110d6381a}
+      \strng{authornamehash}{013ba0b2a1af0ba7815401fbfb638dc6}
+      \strng{authorfullhash}{3c4617aa3cb2a4d7072c74c110d6381a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Learning Representations}
+      \field{title}{Can {LLMs} Express Their Uncertainty? An Empirical Evaluation of Confidence Elicitation in {LLMs}}
+      \field{year}{2024}
+    \endentry
+    \entry{bai2025qwen25vl}{article}{}
+      \name{author}{27}{}{%
+        {{hash=57a8adba5cc2bab3f31533e0cecc106b}{%
+           family={Bai},
+           familyi={B\bibinitperiod},
+           given={Shuai},
+           giveni={S\bibinitperiod}}}%
+        {{hash=2cf5911274cca6a4856373ca4ffc5553}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Keqin},
+           giveni={K\bibinitperiod}}}%
+        {{hash=1f6b77a91e6aabb330a12dacbb1afaca}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Xuejing},
+           giveni={X\bibinitperiod}}}%
+        {{hash=3285d4d1e4e3d71cbf6f1d7292205da4}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Jialin},
+           giveni={J\bibinitperiod}}}%
+        {{hash=a2d8dc14e742896356083652423f2f70}{%
+           family={Ge},
+           familyi={G\bibinitperiod},
+           given={Wenbin},
+           giveni={W\bibinitperiod}}}%
+        {{hash=0e339e2d98a016927dec3c34c9a12281}{%
+           family={Song},
+           familyi={S\bibinitperiod},
+           given={Sibo},
+           giveni={S\bibinitperiod}}}%
+        {{hash=1931ac25a20d7791fabefcfa7575fc9d}{%
+           family={Dang},
+           familyi={D\bibinitperiod},
+           given={Kai},
+           giveni={K\bibinitperiod}}}%
+        {{hash=c26cc02bbb5db725a2c79cb200894d76}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Peng},
+           giveni={P\bibinitperiod}}}%
+        {{hash=be21ceb52b7089f735f8f579b1a18cb6}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Shijie},
+           giveni={S\bibinitperiod}}}%
+        {{hash=e5d55ceb618761c66de79968a9ed937f}{%
+           family={Tang},
+           familyi={T\bibinitperiod},
+           given={Jun},
+           giveni={J\bibinitperiod}}}%
+        {{hash=be1a1ecfc16b04f2ec35438084877519}{%
+           family={Zhong},
+           familyi={Z\bibinitperiod},
+           given={Humen},
+           giveni={H\bibinitperiod}}}%
+        {{hash=b96cc33cb953937d6dd53bf593753258}{%
+           family={Zhu},
+           familyi={Z\bibinitperiod},
+           given={Yuanzhi},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=183da6d45ab14d06dab7233a6f86fd83}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Mingkun},
+           giveni={M\bibinitperiod}}}%
+        {{hash=1b9ea789a8a7c331281717610bc2ff1e}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Zhaohai},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=5b895c9ed37fcf86c86bbf751a14ec23}{%
+           family={Wan},
+           familyi={W\bibinitperiod},
+           given={Jianqiang},
+           giveni={J\bibinitperiod}}}%
+        {{hash=d3bba33b51acaa0a272de7a2f6dfa233}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Pengfei},
+           giveni={P\bibinitperiod}}}%
+        {{hash=9a3131ca498ba863c0c6f33fa7baac32}{%
+           family={Ding},
+           familyi={D\bibinitperiod},
+           given={Wei},
+           giveni={W\bibinitperiod}}}%
+        {{hash=5fa76a83a6eb507d17ab524c4ea1289f}{%
+           family={Fu},
+           familyi={F\bibinitperiod},
+           given={Zheren},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=37ab3773594025d7f25c839aac01952d}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Yiheng},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=4f5f3e6c1928d261b6b2fdb7f9e1ab26}{%
+           family={Ye},
+           familyi={Y\bibinitperiod},
+           given={Jiabo},
+           giveni={J\bibinitperiod}}}%
+        {{hash=cbe8786ed671a7d1bcc71d6c1420229f}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Xi},
+           giveni={X\bibinitperiod}}}%
+        {{hash=6cda28b36045886637abcb07474b3a74}{%
+           family={Xie},
+           familyi={X\bibinitperiod},
+           given={Tianbao},
+           giveni={T\bibinitperiod}}}%
+        {{hash=e34e7ae3e82626dc3b2cc00cd88bb28c}{%
+           family={Cheng},
+           familyi={C\bibinitperiod},
+           given={Zesen},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=df428416bb33b1ea50cc8131fd7dd043}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Hang},
+           giveni={H\bibinitperiod}}}%
+        {{hash=1b198e2209bcc0774264675c8138dfcd}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Zhibo},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=e8fe14b0a8215f3c9541485fb4059819}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Haiyang},
+           giveni={H\bibinitperiod}}}%
+        {{hash=25808280f693f61155a803aef8f7ec83}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Junyang},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{630dd0397006d5c5de2afc8583ba38fa}
+      \strng{fullhash}{78e3b9ec922dfa49768e4d2b37e171b4}
+      \strng{bibnamehash}{630dd0397006d5c5de2afc8583ba38fa}
+      \strng{authorbibnamehash}{630dd0397006d5c5de2afc8583ba38fa}
+      \strng{authornamehash}{630dd0397006d5c5de2afc8583ba38fa}
+      \strng{authorfullhash}{78e3b9ec922dfa49768e4d2b37e171b4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.CV}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{arXiv preprint arXiv:2502.13923}
+      \field{title}{Qwen2.5-VL Technical Report}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2502.13923
+      \endverb
+    \endentry
+    \entry{bai2025qwen3vl}{article}{}
+      \name{author}{1}{}{%
+        {{hash=4622c4bb7444dadba22813c2addff5e7}{%
+           family={{Qwen Team}},
+           familyi={Q\bibinitperiod}}}%
+      }
+      \strng{namehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{fullhash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{bibnamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authorbibnamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authornamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authorfullhash}{4622c4bb7444dadba22813c2addff5e7}
+      \field{extraname}{1}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2511.21631}
+      \field{title}{{Qwen3-VL} Technical Report}
+      \field{year}{2025}
+    \endentry
+    \entry{qwen2026qwen35}{online}{}
+      \name{author}{1}{}{%
+        {{hash=4622c4bb7444dadba22813c2addff5e7}{%
+           family={{Qwen Team}},
+           familyi={Q\bibinitperiod}}}%
+      }
+      \strng{namehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{fullhash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{bibnamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authorbibnamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authornamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authorfullhash}{4622c4bb7444dadba22813c2addff5e7}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Qwen3.5}: Towards Native Multimodal Agents}
+      \field{urlday}{3}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://qwen.ai/blog?id=qwen3.5
+      \endverb
+      \verb{url}
+      \verb https://qwen.ai/blog?id=qwen3.5
+      \endverb
+    \endentry
+    \entry{wang2024qwen2vl}{article}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{hash=c26cc02bbb5db725a2c79cb200894d76}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Peng},
+           giveni={P\bibinitperiod}}}%
+        {{hash=57a8adba5cc2bab3f31533e0cecc106b}{%
+           family={Bai},
+           familyi={B\bibinitperiod},
+           given={Shuai},
+           giveni={S\bibinitperiod}}}%
+        {{hash=158e59f864e05ae9b9e387849a705a89}{%
+           family={Tan},
+           familyi={T\bibinitperiod},
+           given={Sinan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=be21ceb52b7089f735f8f579b1a18cb6}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Shijie},
+           giveni={S\bibinitperiod}}}%
+        {{hash=bdbfd000a8f63f447f8d94b01d0a95a6}{%
+           family={Fan},
+           familyi={F\bibinitperiod},
+           given={Zhihao},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=dd935a128aad343ed15dbb47a481d356}{%
+           family={Bai},
+           familyi={B\bibinitperiod},
+           given={Jinze},
+           giveni={J\bibinitperiod}}}%
+        {{hash=2cf5911274cca6a4856373ca4ffc5553}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Keqin},
+           giveni={K\bibinitperiod}}}%
+        {{hash=1f6b77a91e6aabb330a12dacbb1afaca}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Xuejing},
+           giveni={X\bibinitperiod}}}%
+        {{hash=3285d4d1e4e3d71cbf6f1d7292205da4}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Jialin},
+           giveni={J\bibinitperiod}}}%
+        {{hash=a2d8dc14e742896356083652423f2f70}{%
+           family={Ge},
+           familyi={G\bibinitperiod},
+           given={Wenbin},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{1945ae4f24598c69c95ba36c072b63da}
+      \strng{fullhash}{22d2ddbb297085cc8bff47ebda6194e8}
+      \strng{bibnamehash}{22d2ddbb297085cc8bff47ebda6194e8}
+      \strng{authorbibnamehash}{22d2ddbb297085cc8bff47ebda6194e8}
+      \strng{authornamehash}{1945ae4f24598c69c95ba36c072b63da}
+      \strng{authorfullhash}{22d2ddbb297085cc8bff47ebda6194e8}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2409.12191}
+      \field{title}{{Qwen2-VL}: Enhancing Vision-Language Model's Perception of the World at Any Resolution}
+      \field{year}{2024}
+    \endentry
+    \entry{qwen2026qwen4}{online}{}
+      \name{author}{1}{}{%
+        {{hash=4622c4bb7444dadba22813c2addff5e7}{%
+           family={{Qwen Team}},
+           familyi={Q\bibinitperiod}}}%
+      }
+      \strng{namehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{fullhash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{bibnamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authorbibnamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authornamehash}{4622c4bb7444dadba22813c2addff5e7}
+      \strng{authorfullhash}{4622c4bb7444dadba22813c2addff5e7}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Qwen4-35B-A3B}}
+      \field{urlday}{9}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://huggingface.co/Qwen/Qwen4-35B-A3B
+      \endverb
+      \verb{url}
+      \verb https://huggingface.co/Qwen/Qwen4-35B-A3B
+      \endverb
+    \endentry
+    \entry{llamacpp}{online}{}
+      \name{author}{2}{}{%
+        {{hash=04310eba93e5dc1c0adb659291d1aeca}{%
+           family={Gerganov},
+           familyi={G\bibinitperiod},
+           given={Georgi},
+           giveni={G\bibinitperiod}}}%
+        {{hash=3879ef7a3d22ff061fe4ac6a2b338424}{%
+           family={{llama.cpp contributors}},
+           familyi={l\bibinitperiod}}}%
+      }
+      \strng{namehash}{b5c1f0e5e1a9fc3296ca943462c5289b}
+      \strng{fullhash}{b5c1f0e5e1a9fc3296ca943462c5289b}
+      \strng{bibnamehash}{b5c1f0e5e1a9fc3296ca943462c5289b}
+      \strng{authorbibnamehash}{b5c1f0e5e1a9fc3296ca943462c5289b}
+      \strng{authornamehash}{b5c1f0e5e1a9fc3296ca943462c5289b}
+      \strng{authorfullhash}{b5c1f0e5e1a9fc3296ca943462c5289b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{llama.cpp: {LLM} Inference in {C/C++}}
+      \field{urlday}{11}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://github.com/ggml-org/llama.cpp
+      \endverb
+      \verb{url}
+      \verb https://github.com/ggml-org/llama.cpp
+      \endverb
+    \endentry
+    \entry{artificialanalysis2026qwen35}{online}{}
+      \name{author}{1}{}{%
+        {{hash=60a0f8adc747278c54843aa94bef2613}{%
+           family={{Artificial Analysis}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{60a0f8adc747278c54843aa94bef2613}
+      \strng{fullhash}{60a0f8adc747278c54843aa94bef2613}
+      \strng{bibnamehash}{60a0f8adc747278c54843aa94bef2613}
+      \strng{authorbibnamehash}{60a0f8adc747278c54843aa94bef2613}
+      \strng{authornamehash}{60a0f8adc747278c54843aa94bef2613}
+      \strng{authorfullhash}{60a0f8adc747278c54843aa94bef2613}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Qwen3.5} Small Models: Everything You Need to Know}
+      \field{urlday}{3}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://artificialanalysis.ai/articles/qwen3-5-small-models
+      \endverb
+      \verb{url}
+      \verb https://artificialanalysis.ai/articles/qwen3-5-small-models
+      \endverb
+    \endentry
+    \entry{keselman2017realsense}{inproceedings}{}
+      \name{author}{4}{}{%
+        {{hash=b3d4eff8be3e1d5f0adb71e2f52bfb8a}{%
+           family={Keselman},
+           familyi={K\bibinitperiod},
+           given={Leonid},
+           giveni={L\bibinitperiod}}}%
+        {{hash=7b68237991da7091bf31bcdb343ae812}{%
+           family={Woodfill},
+           familyi={W\bibinitperiod},
+           given={John\bibnamedelima Iselin},
+           giveni={J\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+        {{hash=81e82c706525a3feccc93af8e18804d6}{%
+           family={Grunnet-Jepsen},
+           familyi={G\bibinithyphendelim J\bibinitperiod},
+           given={Anders},
+           giveni={A\bibinitperiod}}}%
+        {{hash=94218d18352a950275aa265a74090329}{%
+           family={Bhowmik},
+           familyi={B\bibinitperiod},
+           given={Achintya},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{47fbc172b7c94c8a5988e0d496142e13}
+      \strng{fullhash}{a6bbc90751d7e301cc7b39d17099f822}
+      \strng{bibnamehash}{a6bbc90751d7e301cc7b39d17099f822}
+      \strng{authorbibnamehash}{a6bbc90751d7e301cc7b39d17099f822}
+      \strng{authornamehash}{47fbc172b7c94c8a5988e0d496142e13}
+      \strng{authorfullhash}{a6bbc90751d7e301cc7b39d17099f822}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)}
+      \field{title}{Intel {RealSense} Stereoscopic Depth Cameras}
+      \field{year}{2017}
+      \field{pages}{1\bibrangedash 10}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1109/CVPRW.2017.167
+      \endverb
+    \endentry
+    \entry{pechpacheco2000laplacian}{inproceedings}{}
+      \name{author}{4}{}{%
+        {{hash=a3df6ea3f337b5ed071bb977f971e876}{%
+           family={Pech-Pacheco},
+           familyi={P\bibinithyphendelim P\bibinitperiod},
+           given={J.\bibnamedelimi L.},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=e4787203528eb9cb2a8766c36be5c75c}{%
+           family={Cristóbal},
+           familyi={C\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+        {{hash=24e182e240f40a5a7d54662f6dea96c1}{%
+           family={Chamorro-Martínez},
+           familyi={C\bibinithyphendelim M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=56debc23923acb003f53f5132f7a5684}{%
+           family={Fernández-Valdivia},
+           familyi={F\bibinithyphendelim V\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{38ba181592aea109b2a975f5a3774983}
+      \strng{fullhash}{ef4b3759d60a7f27081a65bc41015866}
+      \strng{bibnamehash}{ef4b3759d60a7f27081a65bc41015866}
+      \strng{authorbibnamehash}{ef4b3759d60a7f27081a65bc41015866}
+      \strng{authornamehash}{38ba181592aea109b2a975f5a3774983}
+      \strng{authorfullhash}{ef4b3759d60a7f27081a65bc41015866}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 15th International Conference on Pattern Recognition (ICPR)}
+      \field{title}{Diatom Autofocusing in Brightfield Microscopy: A Comparative Study}
+      \field{volume}{3}
+      \field{year}{2000}
+      \field{pages}{314\bibrangedash 317}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1109/ICPR.2000.903548
+      \endverb
+    \endentry
+    \entry{shtedritski2023redcircle}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{hash=95b48178873be2916977b52b5ae6b82c}{%
+           family={Shtedritski},
+           familyi={S\bibinitperiod},
+           given={Aleksandar},
+           giveni={A\bibinitperiod}}}%
+        {{hash=38653b91e9827bc3f88fb8756615d1b2}{%
+           family={Rupprecht},
+           familyi={R\bibinitperiod},
+           given={Christian},
+           giveni={C\bibinitperiod}}}%
+        {{hash=85ab53268da1006b51b453d57d3566f2}{%
+           family={Vedaldi},
+           familyi={V\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{2d0a5c8498aa47d2c89afd1278e8057f}
+      \strng{fullhash}{d5a2e1a0efef8eca3c2abe71bd52a858}
+      \strng{bibnamehash}{d5a2e1a0efef8eca3c2abe71bd52a858}
+      \strng{authorbibnamehash}{d5a2e1a0efef8eca3c2abe71bd52a858}
+      \strng{authornamehash}{2d0a5c8498aa47d2c89afd1278e8057f}
+      \strng{authorfullhash}{d5a2e1a0efef8eca3c2abe71bd52a858}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE/CVF International Conference on Computer Vision}
+      \field{title}{What does {CLIP} know about a red circle? Visual prompt engineering for {VLMs}}
+      \field{year}{2023}
+      \field{pages}{11987\bibrangedash 11997}
+      \range{pages}{11}
+    \endentry
+    \entry{intel_realsense_d455}{online}{}
+      \name{author}{1}{}{%
+        {{hash=b7f0fb90e404efb48f8a85a517dec3c9}{%
+           family={{Intel Corporation}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{b7f0fb90e404efb48f8a85a517dec3c9}
+      \strng{fullhash}{b7f0fb90e404efb48f8a85a517dec3c9}
+      \strng{bibnamehash}{b7f0fb90e404efb48f8a85a517dec3c9}
+      \strng{authorbibnamehash}{b7f0fb90e404efb48f8a85a517dec3c9}
+      \strng{authornamehash}{b7f0fb90e404efb48f8a85a517dec3c9}
+      \strng{authorfullhash}{b7f0fb90e404efb48f8a85a517dec3c9}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Intel RealSense Depth Camera D455}
+      \field{urlday}{11}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.intelrealsense.com/depth-camera-d455/
+      \endverb
+      \verb{url}
+      \verb https://www.intelrealsense.com/depth-camera-d455/
+      \endverb
+    \endentry
+    \entry{unitree_go1}{online}{}
+      \name{author}{1}{}{%
+        {{hash=1816738b3d76b98cee588de847aee6f0}{%
+           family={{Unitree Robotics}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{1816738b3d76b98cee588de847aee6f0}
+      \strng{fullhash}{1816738b3d76b98cee588de847aee6f0}
+      \strng{bibnamehash}{1816738b3d76b98cee588de847aee6f0}
+      \strng{authorbibnamehash}{1816738b3d76b98cee588de847aee6f0}
+      \strng{authornamehash}{1816738b3d76b98cee588de847aee6f0}
+      \strng{authorfullhash}{1816738b3d76b98cee588de847aee6f0}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Unitree Go1}
+      \field{urlday}{11}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.unitree.com/go1
+      \endverb
+      \verb{url}
+      \verb https://www.unitree.com/go1
+      \endverb
+    \endentry
+    \entry{quigley2009ros}{inproceedings}{}
+      \name{author}{8}{}{%
+        {{hash=9404eebbe5c52f5580a6f6515ebcbb80}{%
+           family={Quigley},
+           familyi={Q\bibinitperiod},
+           given={Morgan},
+           giveni={M\bibinitperiod}}}%
+        {{hash=03be3bc097356f7d1ec26652c7045241}{%
+           family={Conley},
+           familyi={C\bibinitperiod},
+           given={Ken},
+           giveni={K\bibinitperiod}}}%
+        {{hash=a8ad4a5f43253f69552460c946e34e49}{%
+           family={Gerkey},
+           familyi={G\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod}}}%
+        {{hash=960c70f75f497debf10c247f8076241e}{%
+           family={Faust},
+           familyi={F\bibinitperiod},
+           given={Josh},
+           giveni={J\bibinitperiod}}}%
+        {{hash=0d11ace6e44e4742ea1692d7ddf4819e}{%
+           family={Foote},
+           familyi={F\bibinitperiod},
+           given={Tully},
+           giveni={T\bibinitperiod}}}%
+        {{hash=fae0a680822c97400d0807bb44b87838}{%
+           family={Leibs},
+           familyi={L\bibinitperiod},
+           given={Jeremy},
+           giveni={J\bibinitperiod}}}%
+        {{hash=1afca7d350a45f78259bb8af3f168e7d}{%
+           family={Wheeler},
+           familyi={W\bibinitperiod},
+           given={Rob},
+           giveni={R\bibinitperiod}}}%
+        {{hash=49e889356ff39df159461bc2895c7e16}{%
+           family={Ng},
+           familyi={N\bibinitperiod},
+           given={Andrew\bibnamedelima Y.},
+           giveni={A\bibinitperiod\bibinitdelim Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{b774a9d43f5be3e4c87661f157618116}
+      \strng{fullhash}{a91a45c430d95c385cb29e58b6b9fd6e}
+      \strng{bibnamehash}{a91a45c430d95c385cb29e58b6b9fd6e}
+      \strng{authorbibnamehash}{a91a45c430d95c385cb29e58b6b9fd6e}
+      \strng{authornamehash}{b774a9d43f5be3e4c87661f157618116}
+      \strng{authorfullhash}{a91a45c430d95c385cb29e58b6b9fd6e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{ICRA Workshop on Open Source Software}
+      \field{title}{ROS: An Open-Source Robot Operating System}
+      \field{year}{2009}
+    \endentry
+    \entry{nvidia_jetson_thor}{online}{}
+      \name{author}{1}{}{%
+        {{hash=a2fe9051fe051f819bd739ef3e340377}{%
+           family={{NVIDIA}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{fullhash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{bibnamehash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{authorbibnamehash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{authornamehash}{a2fe9051fe051f819bd739ef3e340377}
+      \strng{authorfullhash}{a2fe9051fe051f819bd739ef3e340377}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Jetson Thor: Advanced AI for Physical Robotics}
+      \field{urlday}{1}
+      \field{urlmonth}{6}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/
+      \endverb
+      \verb{url}
+      \verb https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/
+      \endverb
+    \endentry
+    \entry{intel_d400_tuning}{report}{}
+      \name{author}{3}{}{%
+        {{hash=81e82c706525a3feccc93af8e18804d6}{%
+           family={Grunnet-Jepsen},
+           familyi={G\bibinithyphendelim J\bibinitperiod},
+           given={Anders},
+           giveni={A\bibinitperiod}}}%
+        {{hash=9bc908dfa97875f240d5f02a09732465}{%
+           family={Sweetser},
+           familyi={S\bibinitperiod},
+           given={John\bibnamedelima N.},
+           giveni={J\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+        {{hash=2a3dc3e374b1f938014cddab1a152d83}{%
+           family={Woodfill},
+           familyi={W\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Intel Corporation}%
+      }
+      \strng{namehash}{95a2e7f2eaac6dbe3a5b59358fdc9e6d}
+      \strng{fullhash}{8fcd08e7004ec2faf6d71e605ffdbd17}
+      \strng{bibnamehash}{8fcd08e7004ec2faf6d71e605ffdbd17}
+      \strng{authorbibnamehash}{8fcd08e7004ec2faf6d71e605ffdbd17}
+      \strng{authornamehash}{95a2e7f2eaac6dbe3a5b59358fdc9e6d}
+      \strng{authorfullhash}{8fcd08e7004ec2faf6d71e605ffdbd17}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Best-Known-Methods for Tuning {Intel} {RealSense} {D400} Depth Cameras for Best Performance}
+      \field{type}{White Paper}
+      \field{urlday}{11}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2018}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://dev.intelrealsense.com/docs/tuning-depth-cameras-for-best-performance
+      \endverb
+      \verb{url}
+      \verb https://dev.intelrealsense.com/docs/tuning-depth-cameras-for-best-performance
+      \endverb
+    \endentry
+    \entry{chroma2026docs}{online}{}
+      \name{author}{1}{}{%
+        {{hash=12f586b0171cf0f06960a27796d811d6}{%
+           family={{Chroma}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{fullhash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{bibnamehash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{authorbibnamehash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{authornamehash}{12f586b0171cf0f06960a27796d811d6}
+      \strng{authorfullhash}{12f586b0171cf0f06960a27796d811d6}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Chroma Documentation}
+      \field{urlday}{3}
+      \field{urlmonth}{10}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://docs.trychroma.com/
+      \endverb
+      \verb{url}
+      \verb https://docs.trychroma.com/
+      \endverb
+    \endentry
+    \entry{kirillov2019panoptic}{inproceedings}{}
+      \name{author}{5}{}{%
+        {{hash=28c5859f568975f174c8668976ed369d}{%
+           family={Kirillov},
+           familyi={K\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+        {{hash=6b4b60e909e78633945f3f9c9dc83e01}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={Kaiming},
+           giveni={K\bibinitperiod}}}%
+        {{hash=bd5dadbe57bedc5957c19a3154c4d424}{%
+           family={Girshick},
+           familyi={G\bibinitperiod},
+           given={Ross},
+           giveni={R\bibinitperiod}}}%
+        {{hash=574542c2f7c4308c28c190f314a2de4c}{%
+           family={Rother},
+           familyi={R\bibinitperiod},
+           given={Carsten},
+           giveni={C\bibinitperiod}}}%
+        {{hash=ecd149fdcb3e0503881d49e545744c3d}{%
+           family={Dollár},
+           familyi={D\bibinitperiod},
+           given={Piotr},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{ae3509cef74d700bc72e166cef519778}
+      \strng{fullhash}{5cb8b3e1d99942e5b3b022a11f5c4aa0}
+      \strng{bibnamehash}{5cb8b3e1d99942e5b3b022a11f5c4aa0}
+      \strng{authorbibnamehash}{5cb8b3e1d99942e5b3b022a11f5c4aa0}
+      \strng{authornamehash}{ae3509cef74d700bc72e166cef519778}
+      \strng{authorfullhash}{5cb8b3e1d99942e5b3b022a11f5c4aa0}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}
+      \field{title}{Panoptic Segmentation}
+      \field{year}{2019}
+      \verb{doi}
+      \verb 10.1109/CVPR.2019.00963
+      \endverb
+    \endentry
+    \entry{zhao2021calibrate}{inproceedings}{}
+      \name{author}{5}{}{%
+        {{hash=396bf132d19d9792c2ce86de28419896}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Zihao},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=f7bf50210206dec5bb19e32a74e1a580}{%
+           family={Wallace},
+           familyi={W\bibinitperiod},
+           given={Eric},
+           giveni={E\bibinitperiod}}}%
+        {{hash=1fdbe6573824ffd09db88df8bfcf769f}{%
+           family={Feng},
+           familyi={F\bibinitperiod},
+           given={Shi},
+           giveni={S\bibinitperiod}}}%
+        {{hash=9fb237891a1517d36109c68767dd6fae}{%
+           family={Klein},
+           familyi={K\bibinitperiod},
+           given={Dan},
+           giveni={D\bibinitperiod}}}%
+        {{hash=0b9694812f0dc77974d99bb875a76d48}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={Sameer},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {PMLR}%
+      }
+      \strng{namehash}{1a9a9295531bb5a924ddd4d69b26eb38}
+      \strng{fullhash}{c2af1fba0c75bfcd3bd4bbf6e6e62b7f}
+      \strng{bibnamehash}{c2af1fba0c75bfcd3bd4bbf6e6e62b7f}
+      \strng{authorbibnamehash}{c2af1fba0c75bfcd3bd4bbf6e6e62b7f}
+      \strng{authornamehash}{1a9a9295531bb5a924ddd4d69b26eb38}
+      \strng{authorfullhash}{c2af1fba0c75bfcd3bd4bbf6e6e62b7f}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 38th International Conference on Machine Learning (ICML)}
+      \field{series}{Proceedings of Machine Learning Research}
+      \field{title}{Calibrate Before Use: Improving Few-Shot Performance of Language Models}
+      \field{volume}{139}
+      \field{year}{2021}
+      \field{pages}{12697\bibrangedash 12706}
+      \range{pages}{10}
+    \endentry
+    \entry{zhou2023ape}{inproceedings}{}
+      \name{author}{7}{}{%
+        {{hash=099f982686892a08a6db04b390ce3be5}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Yongchao},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=0d8e7bcebeccbcfba091ddd9e4531a30}{%
+           family={Muresanu},
+           familyi={M\bibinitperiod},
+           given={Andrei\bibnamedelima Ioan},
+           giveni={A\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+        {{hash=c794e00418193d8f660ded693e347726}{%
+           family={Han},
+           familyi={H\bibinitperiod},
+           given={Ziwen},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=a55354afdc74a598db2bc1800a0474e7}{%
+           family={Paster},
+           familyi={P\bibinitperiod},
+           given={Keiran},
+           giveni={K\bibinitperiod}}}%
+        {{hash=ce3c9b243817aea2c3bd5d47cad6c595}{%
+           family={Pitis},
+           familyi={P\bibinitperiod},
+           given={Silviu},
+           giveni={S\bibinitperiod}}}%
+        {{hash=c552ac54562b5a487ad836fb9c254c94}{%
+           family={Chan},
+           familyi={C\bibinitperiod},
+           given={Harris},
+           giveni={H\bibinitperiod}}}%
+        {{hash=8aa66e8231cc2fdbe67aa4f18ca970c6}{%
+           family={Ba},
+           familyi={B\bibinitperiod},
+           given={Jimmy},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{0894df0bfeb65fefe7e622c7ba96d2ec}
+      \strng{fullhash}{634805388b76664d4c6f0eec48134539}
+      \strng{bibnamehash}{634805388b76664d4c6f0eec48134539}
+      \strng{authorbibnamehash}{634805388b76664d4c6f0eec48134539}
+      \strng{authornamehash}{0894df0bfeb65fefe7e622c7ba96d2ec}
+      \strng{authorfullhash}{634805388b76664d4c6f0eec48134539}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{International Conference on Learning Representations (ICLR)}
+      \field{title}{Large Language Models Are Human-Level Prompt Engineers}
+      \field{year}{2023}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

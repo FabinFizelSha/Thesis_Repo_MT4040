@@ -1,0 +1,782 @@
+\chapter{Results}
+\label{chap:results}
+
+{\small This chapter reports the experimental results in the order of the processing pipeline. Section~\ref{sec:results_segmentation} examines the segmentation backend and its configuration, Section~\ref{sec:results_tracking} object tracking and crop selection, Section~\ref{sec:results_vlm} the comparison of VLMs and prompts, Section~\ref{sec:results_visual} the resulting scene graphs across environments, and Section~\ref{sec:results_runtime} the runtime performance of the complete pipeline. Since the experiments differ in data, configuration and purpose, each section first states its own experimental setup.\par}
+
+% ===========================================================================
+% Chart data: PQ benchmark on the Jetson AGX Thor (comparison.csv, comparison_B.csv)
+% ===========================================================================
+\definecolor{rsgblue}{RGB}{0,114,178}
+\definecolor{rsgorange}{RGB}{230,159,0}
+
+% Experiment A: backend comparison
+\pgfplotstableread{
+grid  nanoPQ  nanoSQ  nanoRQ  nanoLat  vitPQ  vitSQ  vitRQ  vitLat
+g3    0.298   0.830   0.359   29.2     0.214  0.848  0.252  610
+g5    0.352   0.825   0.427   57.7     0.283  0.834  0.340  1037
+g7    0.375   0.821   0.456   101.2    0.308  0.830  0.372  1677
+}\pqBackendTable
+
+% Experiment B1: NanoSAM grid sweep
+\pgfplotstableread{
+grid  PQ     FPS
+g7    0.359  9.7
+g6    0.347  12.7
+g5    0.344  16.6
+g4    0.320  23.7
+g3    0.294  33.9
+}\pqGridTable
+
+% Experiment B3: NMS IoU sweep (4x4 grid, threshold 0.80)
+\pgfplotstableread{
+nms   PQ     overlap
+n000  0.298  0.0
+n010  0.320  1.3
+n015  0.320  2.0
+n030  0.319  3.9
+}\pqNmsTable
+
+% Experiment B2: mask threshold sweep (4x4 grid, NMS IoU 0.10)
+\pgfplotstableread{
+thr   PQ     FPS
+t070  0.321  23.3
+t080  0.320  23.7
+t090  0.318  23.4
+}\pqThrTable
+
+% ===========================================================================
+\section{Segmentation Backend and Configuration}
+\label{sec:results_segmentation}
+
+{\small The segmentation models for object proposals (Section~\ref{subsec:method_proposals}) were evaluated offline on stored frames, outside the running pipeline, so that their masks could be compared with ground truth and their latency measured in isolation. The benchmark consists of 500 frames of the uHumans2~\cite{rosinol2021kimera} office scene at $720 \times 480$ pixels, sampled about every 0.75\,s. The simulator provides a segmentation image that labels each pixel with a class but does not distinguish objects of the same class. Each connected region of one class was therefore taken as one ground-truth object; as a consequence, touching objects of the same class, such as the two water dispensers in Figure~\ref{fig:results_gt_example}, form a single object. Regions smaller than 3500 pixels were ignored in the evaluation. This gives 5231 objects, on average 10.5 per frame (Figure~\ref{fig:results_gt_example}).\par}
+
+\begin{figure}[htbp]
+	\centering
+	\begin{subfigure}[t]{0.49\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]{example_images/gt_example_rgb.png}
+		\caption{RGB image.}
+		\label{fig:results_gt_example_rgb}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.49\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]{example_images/gt_example_instances.png}
+		\caption{Ground-truth objects.}
+		\label{fig:results_gt_example_gt}
+	\end{subfigure}
+	\caption[Example benchmark frame with ground-truth objects]{Example benchmark frame. Each colour is one ground-truth object; hatched regions are below 3500 pixels and ignored.}
+	\label{fig:results_gt_example}
+\end{figure}
+
+{\small The masks were scored with the Panoptic Quality (PQ) of Kirillov et al.~\cite{kirillov2019panoptic}, applied without class labels. A mask $p$ and a ground-truth object $g$ match if their IoU exceeds 0.5; since neither masks nor objects overlap, each object has at most one such mask, and the result is independent of the order of the masks. Unmatched objects count as false negatives ($\mathit{FN}$), unmatched masks as false positives ($\mathit{FP}$). Pooled over all frames,
+\begin{equation}
+	\mathrm{PQ} =
+	\underbrace{\frac{\sum_{(p,g) \in \mathit{TP}} \mathrm{IoU}(p,g)}{|\mathit{TP}|}}_{\text{Segmentation Quality (SQ)}}
+	\times
+	\underbrace{\frac{|\mathit{TP}|}{|\mathit{TP}| + \tfrac{1}{2}|\mathit{FP}| + \tfrac{1}{2}|\mathit{FN}|}}_{\text{Recognition Quality (RQ)}} ,
+	\label{eq:pq}
+\end{equation}
+where $\mathit{TP}$ is the set of matched pairs. SQ measures how closely the found objects are outlined, RQ, an F1 score, how many objects are found without spurious masks. All runs were performed on a Jetson AGX Thor~\cite{nvidia_jetson_thor} (JetPack~7.2, TensorRT~10.16~\cite{nvidia_tensorrt}) in its maximum power mode without other workload. The latency covers the complete processing of a frame, from the image in memory to the final masks, and is the median over three passes after ten warm-up frames.\par}
+
+{\small In a first experiment, NanoSAM~\cite{nanosam2023} was compared with SAM~\cite{kirillov2023segmentanything} with a ViT-B encoder (PyTorch, full precision), both prompted with $3 \times 3$, $5 \times 5$ and $7 \times 7$ grids and post-processed identically: single-mask output per prompt, logit threshold 0.80, minimum mask size 3500 pixels and NMS~\cite{neubeck2006nms} at an IoU of 0.10. At every grid density, NanoSAM is more accurate and about ten times faster than ViT-B (Figure~\ref{fig:results_sam_backend}). The difference comes from how many objects are found, not from how well they are outlined. Both models produce about the same number of masks per frame, and the objects that ViT-B does find are outlined just as well. However, fewer of its masks correspond to a real object: they more often cover only part of an object or spill over onto its neighbours. Denser grids help both models with diminishing returns, as many prompts fall on the same large surfaces, and even the densest grid finds fewer than half of the objects. These results confirm the choice of NanoSAM (Section~\ref{sec:nanosam}).\par}
+
+\begin{figure}[!htb]
+	\centering
+	\pgfplotsset{
+		pqbars/.style={
+			ybar, scale only axis, width=0.66\linewidth, height=3.2cm, bar width=4.5pt,
+			symbolic x coords={g3,g5,g7}, xtick=data,
+			xticklabels={$3\times3$,$5\times5$,$7\times7$},
+			enlarge x limits=0.28, xlabel={Prompt grid},
+			tick label style={font=\tiny}, label style={font=\scriptsize},
+			nodes near coords,
+			nodes near coords style={font=\tiny, rotate=90, anchor=west, /pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=2},
+		},
+		nanobar/.style={draw=rsgblue!80!black, fill=rsgblue},
+		vitbar/.style={draw=rsgorange!80!black, fill=rsgorange},
+	}
+	\begin{subfigure}[t]{0.24\linewidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[pqbars, ymin=0, ymax=0.6, ylabel={PQ}, legend to name=samlegend, legend columns=-1, legend style={draw=none, font=\scriptsize, /tikz/every even column/.append style={column sep=3mm}}]
+				\addplot[nanobar] table[x=grid, y=nanoPQ] {\pqBackendTable};
+				\addplot[vitbar] table[x=grid, y=vitPQ] {\pqBackendTable};
+				\legend{NanoSAM, ViT-B}
+			\end{axis}
+		\end{tikzpicture}
+		\caption{PQ.}
+		\label{fig:results_sam_backend_pq}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.24\linewidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[pqbars, ymode=log, log origin=infty, ymin=10, ymax=20000,
+				ylabel={Latency (ms)}, point meta=rawy,
+				nodes near coords style={/pgf/number format/precision=0, /pgf/number format/fixed zerofill=false, /pgf/number format/1000 sep={}}]
+				\addplot[nanobar] table[x=grid, y=nanoLat] {\pqBackendTable};
+				\addplot[vitbar] table[x=grid, y=vitLat] {\pqBackendTable};
+			\end{axis}
+		\end{tikzpicture}
+		\caption{Latency.}
+		\label{fig:results_sam_backend_latency}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.24\linewidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[pqbars, ymin=0, ymax=0.7, ylabel={RQ}]
+				\addplot[nanobar] table[x=grid, y=nanoRQ] {\pqBackendTable};
+				\addplot[vitbar] table[x=grid, y=vitRQ] {\pqBackendTable};
+			\end{axis}
+		\end{tikzpicture}
+		\caption{RQ.}
+		\label{fig:results_sam_backend_rq}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.24\linewidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[pqbars, ymin=0, ymax=1.2, ylabel={SQ}]
+				\addplot[nanobar] table[x=grid, y=nanoSQ] {\pqBackendTable};
+				\addplot[vitbar] table[x=grid, y=vitSQ] {\pqBackendTable};
+			\end{axis}
+		\end{tikzpicture}
+		\caption{SQ.}
+		\label{fig:results_sam_backend_sq}
+	\end{subfigure}
+
+	\vspace{1mm}
+	\pgfplotslegendfromname{samlegend}
+	\caption[Comparison of NanoSAM and SAM ViT-B]{NanoSAM against SAM ViT-B on the benchmark: (a) PQ, (b) median latency (log scale), (c) RQ, (d) SQ.}
+	\label{fig:results_sam_backend}
+\end{figure}
+
+{\small A second experiment aimed to find a NanoSAM configuration that is fast enough for the pipeline while keeping as much of the segmentation quality as possible, and to check whether the overlap between the generated masks can be reduced without losing accuracy. It used the same frames, scoring and timing as the first experiment, but took the input scale of 0.85, the cap of 8 masks and the minimum mask size of 3500 pixels from the pipeline configuration; the two experiments are therefore not directly comparable. Three parameters were varied one at a time, each step keeping the values chosen before. The grid density was varied from $7 \times 7$ to $3 \times 3$ and chosen as a trade-off between PQ and latency. The mask threshold (0.70, 0.80, 0.90) was then tested for its effect on PQ\@. Finally, the NMS IoU (0, 0.10, 0.15, 0.30) was varied to determine how strongly overlapping masks can be suppressed without reducing PQ, since overlapping masks lead to overlapping object crops.\par}
+
+{\small Sparser grids lose PQ almost entirely through recall (Figure~\ref{fig:results_sam_grid}), while SQ and precision stay nearly constant: fewer prompts miss objects rather than producing poorer masks. Since the encoder takes a constant 11\,ms, the latency is governed by the number of prompts. The loss of PQ steepens below $5 \times 5$, and a $4 \times 4$ grid was chosen as the balance, with a 95th-percentile latency of only 44\,ms. The mask threshold has almost no effect on PQ, so a conservative value of 0.80 was chosen. For the NMS, only the complete suppression of overlaps costs accuracy, because it removes about one valid mask per frame; any IoU from 0.10 upwards gives the same PQ, and 0.30 was chosen, since it keeps slightly more masks per frame while the overlap remains a few per cent of the pixels.\par}
+
+\begin{figure}[!htb]
+	\centering
+	\pgfplotsset{
+		pqdual/.style={
+			ybar, scale only axis, width=0.56\linewidth, height=3.2cm, bar width=5.5pt,
+			ymin=0, ymax=0.6, axis y line*=left,
+			ylabel={PQ}, ylabel style={text=rsgblue!80!black}, y tick label style={text=rsgblue!80!black},
+			xtick=data, enlarge x limits=0.2,
+			nodes near coords,
+			nodes near coords style={font=\tiny, rotate=90, anchor=west, /pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=3},
+			tick label style={font=\tiny}, label style={font=\scriptsize},
+		},
+		pqline/.style={
+			scale only axis, width=0.56\linewidth, height=3.2cm,
+			axis y line*=right, axis x line=none, enlarge x limits=0.2,
+			ylabel style={text=rsgorange!80!black}, y tick label style={text=rsgorange!80!black},
+			tick label style={font=\tiny}, label style={font=\scriptsize},
+			legend style={at={(0.5,1.03)}, anchor=south, legend columns=-1, draw=none, font=\tiny},
+		},
+		pqbarstyle/.style={draw=rsgblue!80!black, fill=rsgblue!70},
+		pqlinestyle/.style={very thick, rsgorange!90!black, mark=*, mark size=1.6pt, mark options={fill=rsgorange, draw=rsgorange!70!black}},
+	}
+	\begin{subfigure}[t]{0.325\linewidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[pqdual, xlabel={Prompt grid}, symbolic x coords={g7,g6,g5,g4,g3},
+				xticklabels={$7{\times}7$,$6{\times}6$,$5{\times}5$,$4{\times}4$,$3{\times}3$}, enlarge x limits=0.13]
+				\addplot[pqbarstyle] table[x=grid, y=PQ] {\pqGridTable};
+			\end{axis}
+			\begin{axis}[pqline, ymin=0, ymax=80, ylabel={fps}, symbolic x coords={g7,g6,g5,g4,g3}, enlarge x limits=0.13]
+				\addlegendimage{ybar, ybar legend, pqbarstyle}\addlegendentry{PQ}
+				\addplot[pqlinestyle] table[x=grid, y=FPS] {\pqGridTable};\addlegendentry{fps}
+			\end{axis}
+		\end{tikzpicture}
+		\caption{Grid density.}
+		\label{fig:results_sam_grid_pps}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.325\linewidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[pqdual, xlabel={Mask threshold}, symbolic x coords={t070,t080,t090},
+				xticklabels={0.70,0.80,0.90}, enlarge x limits=0.3]
+				\addplot[pqbarstyle] table[x=thr, y=PQ] {\pqThrTable};
+			\end{axis}
+			\begin{axis}[pqline, ymin=0, ymax=80, ylabel={fps}, symbolic x coords={t070,t080,t090}, enlarge x limits=0.3]
+				\addlegendimage{ybar, ybar legend, pqbarstyle}\addlegendentry{PQ}
+				\addplot[pqlinestyle] table[x=thr, y=FPS] {\pqThrTable};\addlegendentry{fps}
+			\end{axis}
+		\end{tikzpicture}
+		\caption{Mask threshold.}
+		\label{fig:results_sam_grid_thr}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.325\linewidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[pqdual, xlabel={NMS IoU}, symbolic x coords={n000,n010,n015,n030},
+				xticklabels={0,0.10,0.15,0.30}, enlarge x limits=0.2]
+				\addplot[pqbarstyle] table[x=nms, y=PQ] {\pqNmsTable};
+			\end{axis}
+			\begin{axis}[pqline, ymin=0, ymax=12, ylabel={Overlap (\%)}, ylabel shift=-3pt, symbolic x coords={n000,n010,n015,n030}, enlarge x limits=0.2]
+				\addlegendimage{ybar, ybar legend, pqbarstyle}\addlegendentry{PQ}
+				\addplot[pqlinestyle] table[x=nms, y=overlap] {\pqNmsTable};\addlegendentry{Overlap}
+			\end{axis}
+		\end{tikzpicture}
+		\caption{NMS IoU.}
+		\label{fig:results_sam_grid_nms}
+	\end{subfigure}
+	\caption[Parameter study of NanoSAM]{Parameter study of NanoSAM (input scale 0.85, at most 8 masks): (a) grid density at threshold 0.80 and NMS IoU 0.10, (b) mask threshold with a $4\times4$ grid, (c) NMS IoU with a $4\times4$ grid and threshold 0.80. Overlap is the share of pixels covered by more than one mask.}
+	\label{fig:results_sam_grid}
+\end{figure}
+
+{\small The pipeline itself uses a $3 \times 3$ grid instead of the selected $4 \times 4$; all other values agree with the study. Apart from the NMS IoU, which has no measurable effect in this range, this corresponds to the $3 \times 3$ point of Figure~\ref{fig:results_sam_grid_pps}: it gives up 0.026 in PQ for about 13\,ms less per frame, in order to leave more GPU time to Hydra~\cite{hughes2022hydra} and the VLM, with which segmentation shares the device (Section~\ref{sec:results_runtime}). The mask threshold of 0.80 is additionally supported by the tracking investigation, since a lower value enlarges the masks of touching objects and reduces the separation between their tracks. The consequences of the lower recall for tracking, in particular masks that merge touching surfaces, are examined in Section~\ref{sec:results_tracking}.\par}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+% ===========================================================================
+% Chart data: tracking and crop-selection experiments (Jetson AGX Orin)
+% ===========================================================================
+% Colours shared with Section~5.1 (defined there; provided here for standalone use)
+\providecolor{rsgblue}{RGB}{0,114,178}
+\providecolor{rsgorange}{RGB}{230,159,0}
+\providecolor{rsggreen}{RGB}{0,158,115}
+
+% Experiment 2: cumulative tightening of the acceptance condition
+\pgfplotstableread{
+run  rate
+R1   3.2
+R2   9.9
+R3   8.0
+R4   9.2
+R5   11.1
+R6   9.4
+}\trkCampaignTable
+
+% Experiment 3: five consecutive sessions with session persistence
+\pgfplotstableread{
+session  newtracks  revisits  vlmcalls
+S1       53         0         28
+S2       1          47        11
+S3       3          50        5
+S4       0          52        2
+S5       1          50        1
+}\trkRevisitTable
+
+% ===========================================================================
+\section{Object Tracking and Crop Selection}
+\label{sec:results_tracking}
+
+{\small Tracking and view selection (Sections~\ref{sec:method_tracking} and~\ref{subsec:method_view_selection}) were evaluated online, in the running pipeline, since both depend on the sequence of observations rather than on individual frames. All experiments replay the office sequence of uHumans2 with ground-truth odometry at a rate of 0.1 (about 1.6\,fps camera input) on a Jetson AGX Orin~\cite{nvidia_jetson_orin}, using the implementation of Section~\ref{subsec:impl_phase1}. Because the odometry is exact, the map and odometry frames coincide and loop-closure re-anchoring is never triggered, so that the results reflect the association alone. Two records were used throughout: a log with one entry per mask-to-track decision, containing the association mode and the individual cue scores, and crops of each track saved at regular intervals, which show the raw single-frame mask. Where runs of different length are compared, the number of tracks is normalised per 100 processed frames.\par}
+
+{\small To evaluate the quality of the tracking, an inspection setup was first established: after a run on a 300\,s segment, the stored crops of all tracks were arranged in a gallery, one row per track, so that the tracks could be compared visually. For the initial configuration (A1), this inspection revealed duplicate tracks, that is, several tracks for one object seen from different viewpoints. A first experiment therefore tuned the parameters of the association score (Equation~\ref{eq:association_score}, Section~\ref{subsec:method_association}) to remove them. Since every run replays the same segment, the total number of tracks served as the measure. The parameters were changed in five steps, A2 to A6; after each step, the number of tracks was recorded, the association log showed in which mode, recent or revisit, the duplicates had been evaluated, and the gallery was inspected again. The first two steps addressed the revisit mode: lowering its threshold $s_{\min}$ from 0.75 to 0.40 (A2) and raising its image weight to 0.35 (A3) raised the number of tracks from 86 to 93 and 92. The log showed why: the duplicates were created about 0.5\,s after the last update of the original track, within the continuation window of 15\,s, and were therefore evaluated in the recent mode. The remaining steps addressed this mode. Lowering its threshold to 0.40 and raising its image weight from 0.25 to 0.35 (A4) gave 79 tracks; lowering the threshold to 0.30 and shortening the continuation window to 8\,s (A5) gave 64, 26\,\% below the initial value; and rebalancing the weights towards the volumetric overlap (A6) gave 63. The recent-mode weights $w_k$ finally adopted are 0.70 for the volumetric overlap, 0.30 for the centroid and 0.45 for the image overlap.\par}
+
+{\small The number of tracks, however, does not guarantee that each track contains only one object. A second experiment therefore inspected the content of the tracks, with the aim of finding nodes that combine two physical objects and removing their cause. For every track, the crop of every tenth observation was saved with the contour of that frame's own mask, together with the 3D box of the observation and the accumulated box of the track, and inspected manually. If the mask of a single frame already outlined two objects, the error came from the segmentation: in this \emph{mask fusion}, anticipated in Section~\ref{sec:results_segmentation}, NanoSAM returns one mask covering two touching surfaces, which the tracker cannot separate. If every mask was correct but the box of the track had grown around a second object, the association had added the mask of another object to the track; the frame at which this happened was located in the decision log by a sudden jump of the object position and an abrupt change of the mask size. Each inspected observation was manually marked as a wrong merge or a correct continuation. The log showed why such \emph{cross-track merges} occurred: two of the five tests of Section~\ref{subsec:method_association} sufficed for a match, and two of them, height compatibility and box overlap, are passed by almost any object standing on a large surface, so the centroid distance and the image overlap, the only tests that distinguish a surface from an object resting on it, had no influence. Since changing the weights did not prevent this, the acceptance rule was made stricter in successive runs, R1 to R6, each building on the previous one (Figure~\ref{fig:results_tracking_campaign}): R2 required three agreeing tests and a stricter centroid limit, R3 repeated this setting, R4 raised the required box overlap, R5 disabled a shortcut that counted touching boxes as overlapping, and R6 discarded masks without enough valid depth for a 3D box. Each change was kept only if, replayed on the logged decisions, it rejected all marked wrong merges and accepted all marked correct continuations. After R6, the crops showed none of the confirmed merges, and its configuration was adopted as final. Following the asymmetric-error principle of Section~\ref{sec:method_tracking}, the resulting fragmentation was accepted: it rose from 3.2 to at most 11.1 tracks per 100 frames and settled at 9.4.\par}
+
+\begin{figure}[!htb]
+	\centering
+	\pgfplotsset{
+		trkbase/.style={
+			scale only axis, height=2.8cm,
+			tick label style={font=\tiny}, label style={font=\scriptsize},
+			legend style={at={(0.5,1.03)}, anchor=south, legend columns=-1, draw=none, font=\tiny, /tikz/every even column/.append style={column sep=1mm}},
+		},
+		trkvals/.style={nodes near coords, nodes near coords style={font=\tiny, rotate=90, anchor=west}},
+		trkblue/.style={draw=rsgblue!80!black, fill=rsgblue!70},
+		trkorange/.style={draw=rsgorange!80!black, fill=rsgorange!70},
+		trkgreen/.style={draw=rsggreen!80!black, fill=rsggreen!70},
+			}
+	\begin{subfigure}[t]{0.48\linewidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[trkbase, width=0.72\linewidth, ybar, bar width=6pt,
+				symbolic x coords={R1,R2,R3,R4,R5,R6}, xtick=data, enlarge x limits=0.08, xlabel={Run},
+				ymin=0, ymax=15, ylabel={Tracks / 100 frames},
+				trkvals, nodes near coords style={/pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=1}]
+				\addplot[trkblue] table[x=run, y=rate] {\trkCampaignTable};
+			\end{axis}
+		\end{tikzpicture}
+		\caption{Tightening runs.}
+		\label{fig:results_tracking_campaign}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.48\linewidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[trkbase, width=0.72\linewidth, ybar, bar width=4pt,
+				symbolic x coords={S1,S2,S3,S4,S5}, xtick=data, enlarge x limits=0.13, xlabel={Session},
+				ymin=0, ymax=72, ylabel={Count}, trkvals]
+				\addplot[trkorange] table[x=session, y=newtracks] {\trkRevisitTable};
+				\addplot[trkblue] table[x=session, y=revisits] {\trkRevisitTable};
+				\addplot[trkgreen] table[x=session, y=vlmcalls] {\trkRevisitTable};
+				\legend{New tracks, Revisits, Labelling calls}
+			\end{axis}
+		\end{tikzpicture}
+		\caption{Sessions with persistence.}
+		\label{fig:results_revisit}
+	\end{subfigure}
+	\caption[Tracking results over the tightening runs and sessions]{Tracking results: (a) fragmentation over the tightening runs R1 to R6 of the second experiment; (b) new tracks, revisit associations and labelling calls over five sessions.}
+	\label{fig:results_tracking}
+\end{figure}
+
+{\small A third experiment measured how reliably objects are re-identified when the pipeline is restarted in an environment it has already mapped. The same 300\,s segment, corresponding to 147 to 148 processed frames, was replayed in five consecutive sessions with the final association configuration. Session persistence (Section~\ref{subsec:method_sessions}) was enabled for this experiment only, and the memory was cleared only before the first session. Each later session resumed from the state saved by the previous one, with the stored timestamps shifted so that restored tracks were first evaluated in the revisit mode. A re-encountered object counts as re-identified if it is associated with a stored track in the revisit mode instead of opening a new track. As Figure~\ref{fig:results_revisit} shows, the first session created all tracks, whereas the following sessions created almost none and associated nearly every re-encountered object as a revisit. In total, 97.5\,\% of the re-encountered objects were re-identified; three of the five misses lie close together above 3.3\,m and probably belong to one tall structure whose centroid shifts beyond the centroid limit as the viewpoint changes. Since restored tracks keep their labels, the number of labelling calls dropped to nearly zero, while the throughput remained unchanged across sessions (Section~\ref{sec:results_runtime}).\par}
+
+{\small To evaluate the view selection of Section~\ref{subsec:method_view_selection}, which chooses the crop passed to the VLM for each track, the crops selected during a run were logged together with the individual terms of their score. A fourth experiment used this log to tune the additive score of Equation~\ref{eq:crop_score}, a weighted sum of pixel count, sharpness, measured as the variance of the Laplacian~\cite{pechpacheco2000laplacian}, and margin. The margin term was first redefined to count object pixels in a 3\,px edge zone instead of on the exact crop border, which spread its values from 0.943--0.991 to 0.476--0.967 and thus made it able to separate tightly cut views from well-framed ones. The weights were then adjusted qualitatively on the crop log of one run with 16 tracks. Since the log contains the three terms of every selected crop, each candidate weighting could be replayed offline, and the replacements it would have accepted were inspected visually. Six ratios $w_P : w_S : w_M$ were compared, namely 1:1:1, 3:1:1, 4:1:1, 5:1:1, 2:2:1 and 2:2:0.5, using two criteria: a replacement that clearly improves the view must still be accepted, such as a gain of 0.59\,\% in Track~1 caused by better framing, whereas replacements between nearly identical views from consecutive frames should be avoided. Equal weights met the first criterion but not the second, as they still accepted many replacements between nearly identical views. Ratios dominated by the pixel term (3:1:1 to 5:1:1) met the second but not the first: they penalised small objects strongly and rejected genuine improvements, including the one in Track~1. The ratios 2:2:1 and 2:2:0.5 met both criteria and selected almost identical crops. The ratio 2:2:1, that is, $w_P = w_S = 0.4$ and $w_M = 0.2$, was adopted. It gives pixel count and sharpness equal and dominant weight, since both determine how much the VLM can see, while the margin term acts as a secondary criterion that favours better framing without rejecting a crop that is large and sharp but tightly cut; of the two equivalent ratios, the round value 1 for the margin was kept for clarity. The score takes about 1\,ms per crop.\par}
+
+{\small The pipeline uses the final association configuration of the second experiment (quorum of three, centroid gate 0.60\,m, overlap threshold 0.50, containment threshold 0.92, touch shortcut disabled) and the crop score with $h = 0.005$. Session persistence is disabled by default, so that every run in the following sections starts from an empty map. The selected crops form the input of the labelling evaluated in Section~\ref{sec:results_vlm}; tracks affected by mask fusion receive a crop that shows two objects.\par}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+% ===========================================================================
+% Chart data: prompt and model comparison (Jetson AGX Orin)
+% ===========================================================================
+% Colours shared with Section~5.1 (defined there; provided here for standalone use)
+\providecolor{rsgblue}{RGB}{0,114,178}
+\providecolor{rsgorange}{RGB}{230,159,0}
+\providecolor{rsggreen}{RGB}{0,158,115}
+
+% Strict accuracy (%) and median inference latency (s) per prompt, runs R1--R9
+% Qwen3 generation: Qwen3-VL-8B (FP16); Qwen3.5 generation: 4B and 9B (Q4_K_M)
+\pgfplotstableread{
+prompt  acc8  acc4  acc9  lat8  lat4  lat9
+P1      48    64    64    6.3   2.7   3.7
+P2      72    80    68    4.8   3.0   4.5
+P3      63    88    68    4.8   2.9   4.1
+}\vlmTable
+
+% Plot styles shared by both figures of this section
+\pgfplotsset{
+	vlmbase/.style={
+		scale only axis, width=0.72\linewidth, height=3cm,
+		ybar, clip=false,
+		symbolic x coords={P1,P2,P3}, xtick=data, enlarge x limits=0.25, xlabel={Prompt},
+		tick label style={font=\tiny}, label style={font=\scriptsize},
+		nodes near coords, nodes near coords style={font=\tiny, rotate=90, anchor=west},
+	},
+	accvals/.style={nodes near coords style={/pgf/number format/fixed, /pgf/number format/precision=0}},
+	latvals/.style={nodes near coords style={/pgf/number format/fixed, /pgf/number format/fixed zerofill, /pgf/number format/precision=1}},
+	vlmblue/.style={draw=rsgblue!80!black, fill=rsgblue!70},
+	vlmorange/.style={draw=rsgorange!80!black, fill=rsgorange!70},
+	vlmgreen/.style={draw=rsggreen!80!black, fill=rsggreen!70},
+}
+
+% ===========================================================================
+\section{VLM and Prompt Comparison}
+\label{sec:results_vlm}
+
+{\small The VLM and its prompt were evaluated online, in the running pipeline, so that the model received exactly the crops produced by the tracking and view selection of Section~\ref{sec:results_tracking}. Every run replayed the office sequence of uHumans2 at a rate of 0.1 on a Jetson AGX Orin and was stopped after 700\,s of wall-clock time, about 70\,s of scene time, so that all runs covered the same part of the scene and produced about 50 object crops each. All other settings were those of the production configuration; only the model and the prompt were changed. The benchmark concerns the identification of objects only: the prompts compared request the label, the mobility class and their confidences, but no risk-relevant information, so the visual-state description of Section~\ref{subsec:method_vlm_contract} was not part of it.
+For every labelling call, the pipeline saved the crop as sent to the model, together with the returned label, mobility class and confidences, the validation result and the inference time reported by llama.cpp~\cite{llamacpp}. After each run, the crops were inspected manually, the correct label was recorded and every wrong answer was assigned to an error type. Accuracy is strict: an answer counts as correct only if both label and mobility class are right, although, since all objects in this scene are static, mobility never cost a point.\par}
+
+\begin{figure}[!htb]
+	\centering
+	\begin{subfigure}[t]{0.48\linewidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[vlmbase, bar width=5pt, ymin=0, ymax=100, ylabel={Accuracy (\%)}, accvals,
+				legend to name=vlmlegend,
+				legend style={legend columns=-1, draw=none, font=\tiny, /tikz/every even column/.append style={column sep=2mm}}]
+				\addplot[vlmblue] table[x=prompt, y=acc8] {\vlmTable};
+				\addplot[vlmorange] table[x=prompt, y=acc4] {\vlmTable};
+				\addplot[vlmgreen] table[x=prompt, y=acc9] {\vlmTable};
+				\legend{Qwen3: Qwen3-VL-8B (FP16), Qwen3.5: Qwen3.5-4B (Q4), Qwen3.5: Qwen3.5-9B (Q4)}
+			\end{axis}
+		\end{tikzpicture}
+		\caption{Accuracy.}
+		\label{fig:results_vlm_acc}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.48\linewidth}
+		\centering
+		\begin{tikzpicture}
+			\begin{axis}[vlmbase, bar width=5pt, ymin=0, ymax=8, ylabel={Median latency (s)}, latvals]
+				\addplot[vlmblue] table[x=prompt, y=lat8] {\vlmTable};
+				\addplot[vlmorange] table[x=prompt, y=lat4] {\vlmTable};
+				\addplot[vlmgreen] table[x=prompt, y=lat9] {\vlmTable};
+			\end{axis}
+		\end{tikzpicture}
+		\caption{Latency.}
+		\label{fig:results_vlm_latency}
+	\end{subfigure}
+
+	\vspace{1mm}
+	\pgfplotslegendfromname{vlmlegend}
+	\caption[Comparison of VLM prompts and model generations]{Comparison of the three prompts on models of two generations, Qwen3 (blue) and Qwen3.5 (orange and green), on the office sequence ($N \approx 50$ crops per run): (a) strict accuracy, (b) median inference latency.}
+	\label{fig:results_vlm}
+\end{figure}
+
+{\small A first experiment used Qwen3-VL-8B~\cite{bai2025qwen3vl} in FP16 without quantisation, the model of the baseline pipeline. Three prompts of increasing complexity, P1 to P3, were compared; they are given in Appendix~\ref{app:vlm_prompts}. P2 and P3 were each revised once against the errors of the preceding prompt on this model and then fixed. As the Qwen3 bars in Figure~\ref{fig:results_vlm_acc} show, P2 raised the accuracy from 48 to 72\,\%, whereas P3 fell back to 63\,\%. The rules and examples of P2 removed the main errors of P1, in which the model named an object outside the contour or a part instead of the whole object, whereas the additional guidance of P3 introduced new confusions between similar classes rather than resolving the remaining errors. P1 also yielded a nearly constant confidence on every crop, wrong answers included, so the validation gate never fired; only P3 produced values below 0.80, and both answers rejected for this reason were correct. At 4.8 to 6.3\,s per call, the model was also slow.\par}
+
+{\small A second experiment repeated the unchanged prompts with Qwen3.5-4B and Qwen3.5-9B~\cite{qwen2026qwen35}, both quantised to 4 bits (Q4\_K\_M~\cite{llamacpp}) and run with reasoning disabled, since the thinking block otherwise consumed the token budget. As the Qwen3.5 bars in Figure~\ref{fig:results_vlm} show, the accuracy of the 4B model rose with every more detailed prompt, from 64\,\% with P1 to 88\,\% with P3, whereas the 9B model reached only 64 to 68\,\% with all three prompts. The larger model was thus not more accurate. On both Qwen3.5 models, P2 removed the main errors of P1 and P3 removed most of the remaining ones. The 9B, however, kept confusing visually similar classes whatever the prompt, which indicates a limitation of the model itself. As with the 8B, only P3 led the models to report confidences below the threshold of 0.80. One problem occurred only on the smaller models: with the first version of P3, the 4B wrote out its step-by-step reasoning in the reply and used up the token budget before giving the JSON answer. A rule at the beginning of the prompt stating that the reply must consist of exactly one JSON object, illustrated by a good and a bad example, solved this, and all answers were then valid.\par}
+
+{\small The 4B model with the format-hardened P3 reached 88\,\% at a median of 2.9\,s and is the most accurate, fastest and least memory-intensive pair. The pipeline therefore uses the profile \texttt{qwen3\_5\_4b\_q4} with reasoning disabled, a temperature of 0, 512 tokens and P3 as the basis of its prompt; the minimum label confidence was kept at 0.80, so that low-confidence labels are retried with a better crop. Since Qwen3.5-4B was at least as accurate as the baseline Qwen3-VL-8B with every prompt and 1.6 to 2.3 times faster, and was adopted by changing only the model profile and the prompt, the comparison supports the expectation of Section~\ref{subsec:qwen} that newer model generations improve the pipeline without changes to its other components. Its latency in the complete pipeline is reported in Section~\ref{sec:results_runtime}.\par}
+
+{\small The risk-relevant information was built on top of the prompt selected in this comparison. For the risk assessment, the deployed prompt asks the model, in addition to the label and the mobility class, for the visual-state description of Section~\ref{subsec:method_vlm_contract}, a short phrase stating what is visibly particular about the object at the time of observation, for instance items placed on a table or whether a monitor is switched on. The description was added as a separate section appended to P3, so that the selected prompt itself remains unchanged and only the output contract is extended by a fifth field; the complete active prompt is given in Appendix~\ref{app:vlm_prompt_deployed}. Since this extension was introduced after the comparison, neither its effect on the label accuracy reported above nor the quality of the descriptions has been measured.\par}
+
+
+
+
+
+
+
+
+
+
+
+
+
+% ===========================================================================
+% Section 5.4 -- Visual Results across Environments
+% (insert in chapters/Results.tex between Sections 5.3 and 5.5)
+% ===========================================================================
+
+\section{Visual Results across Environments}
+\label{sec:results_visual}
+
+{\small This section shows the scene graphs produced by the complete pipeline in its final configuration (Sections~\ref{sec:results_segmentation} to~\ref{sec:results_vlm}, risk VLM disabled). One run each was performed on the Jetson AGX Thor on the apartment sequence of uHumans2 and on the office1-1 sequence of OpenLORIS-Scene~\cite{shi2020openloris}, the latter with wheel odometry (Section~\ref{subsec:impl_datasets}) and an adapted profile of the configuration, since the real RealSense data differ from the simulated images in resolution, depth noise and object appearance. The two sequences complement the office scene used in the preceding sections: the apartment is a second simulated environment and contains a person, so that it shows the treatment of a dynamic object, whereas OpenLORIS-Scene provides real sensor data with measured depth and odometry. Session persistence was disabled, so that each run started from an empty map. Figures~\ref{fig:results_visual} to~\ref{fig:results_visual_apartment} were taken in RViz during the runs.\par}
+
+{\small Apart from the dataset-specific input settings (topics, coordinate frames and depth format), the OpenLORIS-Scene profile deviates from the final configuration in the following values. NanoSAM uses a $4 \times 4$ prompt grid, keeps at most 10 masks per frame and discards masks smaller than 6000 pixels, instead of $3 \times 3$, 8 and 3500. The centroid gate of the association is reduced from 0.60\,m to 0.50\,m. The slot of a new track is written into the semantic image passed to Hydra only from the third observation of the track onwards, so that short-lived spurious segments do not enter the map. The crop passed to the VLM includes 25\,\% instead of 10\,\% context around the object and is sent only above a crop score of 0.31 instead of 0.28. The minimum label confidence is lowered from 0.80 to 0.76. All other parameters of the pipeline configuration are identical. These values were determined with the same optimisation procedure as the final configuration for the office scene (Sections~\ref{sec:results_segmentation} to~\ref{sec:results_vlm}).\par}
+
+
+\begin{figure}[p]
+	\centering
+	\captionsetup[subfigure]{font=footnotesize,skip=1pt}
+	\setlength{\fboxsep}{0pt}\setlength{\fboxrule}{0.4pt}
+	\begin{subfigure}[t]{0.70\linewidth}
+		\centering
+		\fbox{\includegraphics[width=\dimexpr\linewidth-2\fboxrule\relax]{example_images/Open_loris1.png}}
+		\caption{Camera view.}
+		\label{fig:results_visual_openloris_camera}
+	\end{subfigure}
+
+	\vspace{0mm}
+	\begin{subfigure}[t]{0.70\linewidth}
+		\centering
+		\fbox{\includegraphics[width=\dimexpr\linewidth-2\fboxrule\relax]{example_images/Open_loris1_front_view.png}}
+		\caption{Front view with object text.}
+		\label{fig:results_visual_openloris_front_labels}
+	\end{subfigure}
+
+	\vspace{0mm}
+	\begin{subfigure}[t]{0.70\linewidth}
+		\centering
+		\fbox{\includegraphics[width=\dimexpr\linewidth-2\fboxrule\relax]{example_images/Open_loris1_top_view.png}}
+		\caption{Top view with object text.}
+		\label{fig:results_visual_openloris_oblique_labels}
+	\end{subfigure}
+
+	\vspace{0mm}
+	\begin{subfigure}[t]{0.43\linewidth}
+		\centering
+		\fbox{\includegraphics[width=\dimexpr\linewidth-2\fboxrule\relax]{example_images/Open_loris1_front_view_wotext.png}}
+		\caption{Front view.}
+		\label{fig:results_visual_openloris_front}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.43\linewidth}
+		\centering
+		\fbox{\includegraphics[width=\dimexpr\linewidth-2\fboxrule\relax]{example_images/Open_loris1_top_view_wotext.png}}
+		\caption{Top view.}
+		\label{fig:results_visual_openloris_oblique}
+	\end{subfigure}
+	\caption[Object layer of the OpenLORIS-Scene office1-1 scene]{Part of the OpenLORIS-Scene office1-1 scene: camera image (a) and object layer of the scene graph with (b, c) and without (d, e) object text.}
+	\label{fig:results_visual}
+\end{figure}
+
+% Full page with two figures: Hydra layers of OpenLORIS and the apartment with a person.
+% It always follows the OpenLORIS figure, since figures keep their order.
+\begin{figure}[p]
+	\centering
+	\captionsetup[subfigure]{font=footnotesize,skip=1pt}
+	\setlength{\fboxsep}{0pt}\setlength{\fboxrule}{0.4pt}
+	\begin{subfigure}[t]{0.49\linewidth}
+		\centering
+		\fbox{\includegraphics[width=\dimexpr\linewidth-2\fboxrule\relax]{example_images/openloris_full1.png}}
+		\caption{Reconstructed mesh and trajectory.}
+		\label{fig:results_visual_openloris_mesh}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.49\linewidth}
+		\centering
+		\fbox{\includegraphics[width=\dimexpr\linewidth-2\fboxrule\relax]{example_images/openloris_full2.png}}
+		\caption{Object layer with edges to the place layer.}
+		\label{fig:results_visual_openloris_layers}
+	\end{subfigure}
+ 
+	\vspace{1mm}
+	\begin{subfigure}[t]{0.68\linewidth}
+		\centering
+		\fbox{\includegraphics[width=\dimexpr\linewidth-2\fboxrule\relax,trim=26 0 8 0,clip]{example_images/openloris_full3.png}}
+		\caption{Rooms, places and objects.}
+		\label{fig:results_visual_openloris_hierarchy}
+	\end{subfigure}
+ 
+	\vspace{1mm}
+	\caption[Hydra layers of the OpenLORIS-Scene office1-1 sequence]{Hydra layers of OpenLORIS-Scene office1-1 at the end of the sequence: mesh with the robot trajectory (a), object layer with edges to the places (b) and hierarchy of rooms, places and objects (c).}
+	\label{fig:results_visual_layers}
+ 
+	\vspace{3mm}
+	\begin{subfigure}[t]{0.49\linewidth}
+		\centering
+		\fbox{\includegraphics[width=\dimexpr\linewidth-2\fboxrule\relax]{example_images/dynamic_image.png}}
+		\caption{Camera view.}
+		\label{fig:results_visual_apartment_camera}
+	\end{subfigure}
+	\hfill
+	\begin{subfigure}[t]{0.49\linewidth}
+		\centering
+		\fbox{\includegraphics[width=\dimexpr\linewidth-2\fboxrule\relax]{example_images/Dynamic_graph.png}}
+		\caption{Person (dynamic object).}
+		\label{fig:results_visual_apartment_detail}
+	\end{subfigure}
+	\caption[uHumans2 apartment scene with a dynamic object]{uHumans2 apartment with a person (dynamic object): camera image (a) and detail of the object layer (b).}
+	\label{fig:results_visual_apartment}
+\end{figure}
+\FloatBarrier
+
+
+
+{\small The graph is drawn in three layers: objects at their reconstructed height, places 10\,m and rooms 20\,m above them. This vertical offset serves only the visualisation and does not change the graph itself. Objects are coloured by label (grey: unlabelled), drawn as cubes if dynamic, fade with their presence likelihood (Equation~\ref{eq:presence_decay}) and carry a grey halo while recently observed. Their text gives identifier, label, mobility class, visual-state description (Section~\ref{subsec:method_vlm_contract}) and presence likelihood, so that all object information passed to downstream risk assessment can be read directly from the figures. Places take the colour of their room, which makes the room segmentation visible in the place layer. The edges are listed in Table~\ref{tab:results_visual_edges}.\par}
+\begin{table}[!htb]
+	\centering
+	\small
+	\caption[Edges in the scene graph visualisation]{Edges in the visualisation. $^{*}$Completed by the Fuser where missing, if no wall lies between the nodes (Section~\ref{subsec:method_graph_fusion}).}
+	\label{tab:results_visual_edges}
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}\renewcommand{\arraystretch}{1.3} % dotted-rule layout
+	\begin{tabular}{@{} l : l : l : l @{}}
+		\toprule
+		Edge & Meaning & Source & Drawn as \\
+		\midrule
+		Room--place    & Place in room        & Hydra$^{*}$ & Black line \\ \hdashline
+		Place--object  & Object at place      & Hydra$^{*}$ & Black line \\ \hdashline
+		Place--place   & Free-space link      & Hydra       & Black line \\ \hdashline
+		Object--object & Hydra adjacency      & Hydra       & Black line \\ \hdashline
+		Room--room     & Adjacent rooms       & Hydra       & Black line \\ \hdashline
+		Contact        & Objects touch        & Fuser       & Amber double arrow \\ \hdashline
+		Identity       & Same physical object & Fuser       & Blue dotted line \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+% Figure with the five OpenLORIS images on one page (checked with the thesis
+% geometry, scrbook A4).
+
+
+
+
+
+
+
+
+
+
+
+% ====================================================================
+% Section 5.5 -- Runtime Performance (last section of chapters/Results.tex)
+% ====================================================================
+% Shared palette (identical to Sections 5.1--5.4; \providecolor keeps an
+% earlier definition if the colours are already declared in the preamble)
+\providecolor{rsgblue}{RGB}{31,119,180}
+\providecolor{rsgorange}{RGB}{255,127,14}
+\providecolor{rsggreen}{RGB}{44,160,44}
+\providecolor{rsgred}{RGB}{214,39,40}
+\providecolor{rsgpurple}{RGB}{148,103,189}
+
+\section{Runtime Performance}
+\label{sec:results_runtime}
+
+{\small This section quantifies the throughput, per-frame latency and resource demand of the pipeline described in Chapter~\ref{chap:implementation} on the two embedded platforms. In all runs, the uHumans2 office bag (\texttt{office\_s1\_00h\_v2}, 506\,s, RGB at 16.41\,Hz) was replayed at a rate of 1.0, so that the input exceeds the processing capacity of either platform, frames are dropped and the maximum sustained throughput is measured. The Jetson AGX Thor (power mode MAXN) was evaluated in three runs of 300\,s, each starting from an empty memory, in the final configuration (object VLM Qwen3.5-4B, Q4\_K\_M, prompt P3); the first 20 frames of each run are excluded as warm-up. The Jetson AGX Orin (power mode MODE\_50W) serves as the reference. Timings come from the per-frame trace of the pipeline, resource figures from \texttt{tegrastats} and \texttt{nvidia-smi}.
+Only the throughput figures are strictly like-for-like, since both platforms ran the same final configuration. Thor achieves about twice the frame rate of Orin (factor 2.03, Figure~\ref{fig:results_runtime_throughput}a), that is, about 30\,\% of the input frames instead of 14\,\%; the variation across the three Thor runs is small, all dropped frames were discarded by the drop-oldest policy of the input queue, and no frame failed. The per-frame Phase~1 latency, measured from frame arrival until publication to Hydra (Section~\ref{subsec:impl_phase1}), is reduced by a factor of about 2.6 on average (Figure~\ref{fig:results_runtime_throughput}b).\par}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[b]{0.36\textwidth}
+    \centering
+    \begin{tikzpicture}
+      \begin{axis}[
+          width=\linewidth, height=3.9cm,
+          ybar, bar width=16pt, bar shift=0pt,
+          symbolic x coords={Orin,Thor}, xtick={Orin,Thor},
+          enlarge x limits=0.5,
+          ymin=0, ymax=6.2,
+          ylabel={Processed frames/s},
+          tick label style={font=\scriptsize, /pgf/number format/1000 sep={}}, label style={font=\scriptsize}, legend cell align=left,
+          nodes near coords, nodes near coords style={font=\scriptsize},
+          legend style={font=\scriptsize, at={(0.5,1.03)}, anchor=south, legend columns=2, draw=none},
+          legend image code/.code={\draw[#1] (0cm,-0.1cm) rectangle (0.2cm,0.12cm);},
+        ]
+        \addplot[fill=rsgblue!70, draw=rsgblue!90!black] coordinates {(Orin,2.36)};
+        \addplot[fill=rsgorange!70, draw=rsgorange!90!black,
+                 error bars/.cd, y dir=both, y explicit]
+                 coordinates {(Thor,4.79) +- (0,0.06)};
+        \legend{AGX Orin, AGX Thor}
+      \end{axis}
+    \end{tikzpicture}
+    \caption{Throughput, final configuration.}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.6\textwidth}
+    \centering
+    \begin{tikzpicture}
+      \begin{axis}[
+          width=\linewidth, height=3.9cm,
+          ybar, bar width=12pt,
+          symbolic x coords={Mean,Median,95th pct.}, xtick=data,
+          enlarge x limits=0.25,
+          ymin=0, ymax=1100,
+          ylabel={Phase 1 latency [ms]},
+          tick label style={font=\scriptsize, /pgf/number format/1000 sep={}}, label style={font=\scriptsize}, legend cell align=left,
+          nodes near coords, nodes near coords style={font=\scriptsize},
+          legend style={font=\scriptsize, at={(0.5,1.03)}, anchor=south, legend columns=2, draw=none},
+          legend image code/.code={\draw[#1] (0cm,-0.1cm) rectangle (0.2cm,0.12cm);},
+        ]
+        \addplot[fill=rsgblue!70, draw=rsgblue!90!black]
+          coordinates {(Mean,729) (Median,718) (95th pct.,925)};
+        \addplot[fill=rsgorange!70, draw=rsgorange!90!black]
+          coordinates {(Mean,279) (Median,249) (95th pct.,490)};
+        \legend{AGX Orin (indicative), AGX Thor}
+      \end{axis}
+    \end{tikzpicture}
+    \caption{Per-frame latency, frame arrival to Hydra input.}
+  \end{subfigure}
+  \caption[Throughput and Phase~1 latency at saturated input]{Runtime at saturated input: (a) throughput (Thor: mean $\pm$ std of three runs), (b) Phase~1 latency (Orin indicative).}
+  \label{fig:results_runtime_throughput}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}
+    \begin{axis}[
+        width=0.92\textwidth, height=3.3cm,
+        xbar stacked, bar width=12pt,
+        symbolic y coords={AGX Thor,AGX Orin}, ytick=data,
+        enlarge y limits=0.45,
+        xmin=0, xmax=850,
+        xlabel={Mean Phase 1 frame time [ms]},
+        tick label style={font=\scriptsize, /pgf/number format/1000 sep={}}, label style={font=\scriptsize}, legend cell align=left,
+        legend style={font=\scriptsize, at={(0.5,1.03)}, anchor=south, legend columns=5, draw=none,
+                      /tikz/every even column/.append style={column sep=6pt}},
+        legend image code/.code={\draw[#1] (0cm,-0.1cm) rectangle (0.2cm,0.12cm);},
+      ]
+      \addplot[fill=rsgpurple!70, draw=rsgpurple!90!black] coordinates {(458.0,AGX Orin) (179.8,AGX Thor)};
+      \addplot[fill=rsggreen!70,  draw=rsggreen!90!black]  coordinates {(102.6,AGX Orin) (21.7,AGX Thor)};
+      \addplot[fill=rsgred!70,    draw=rsgred!90!black]    coordinates {(78.4,AGX Orin)  (15.5,AGX Thor)};
+      \addplot[fill=gray!60,      draw=gray!90!black]      coordinates {(36.1,AGX Orin)  (44.9,AGX Thor)};
+      \addplot[fill=black!12,     draw=black!50]           coordinates {(53.5,AGX Orin)  (17.1,AGX Thor)};
+      \legend{Segmentation (NanoSAM), Geometry, Association, Queueing, Other}
+      \node[anchor=west, font=\scriptsize, fill=white, inner sep=1pt, xshift=2pt] at (axis cs:728.5,AGX Orin) {729\,ms};
+      \node[anchor=west, font=\scriptsize, fill=white, inner sep=1pt, xshift=2pt] at (axis cs:279.2,AGX Thor) {279\,ms};
+    \end{axis}
+  \end{tikzpicture}
+  \caption[Phase~1 frame time by stage group]{Mean Phase~1 frame time by stage group (``Other'': message construction, crop scoring and minor stages; Orin indicative).}
+  \label{fig:results_runtime_stages}
+\end{figure}
+
+{\small Figure~\ref{fig:results_runtime_stages} decomposes the mean frame time into five stage groups. Segmentation with NanoSAM dominates on both platforms, with about two thirds of the frame time, and is about 2.6 times faster on Thor, almost entirely through faster inference. Since segmentation sets the frame time, the end-to-end reduction of the latency essentially follows the segmentation gain. The CPU-side stages shrink more strongly, by factors of about 4.7 to 7.
+With the same model and prompt, an object-labelling call on Thor is about 2.3 times faster than in the Orin measurements of Section~\ref{sec:results_vlm}, although on Thor it shares the GPU with segmentation (Figure~\ref{fig:results_runtime_vlm}a). Most of a call is spent generating the answer, at about 49 tokens/s, rather than processing the prompt (Figure~\ref{fig:results_runtime_vlm}b), as reported by the llama.cpp server. Even at this speed, the VLM limits the labelling path on a first visit. Each run issues 463 to 492 calls, more than the server can handle as they arrive: the request queue, with a capacity of 300, stays close to full and the server is busy about 98\,\% of the time. A request therefore waits 199 to 210\,s on average, and the remaining backlog needs a further 330 to 380\,s to clear after the bag has ended. As a result, semantic labels lag the geometry by several minutes on a first pass. This delay is limited to first visits: objects that are already known keep their labels, so the number of calls falls sharply on revisits (from 28 to 1 over five sessions, Section~\ref{sec:results_tracking}). A mitigation for first visits is discussed in Chapter~\ref{chap:limitations}.\par}
+
+\begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \begin{tikzpicture}
+      \begin{axis}[
+          width=\linewidth, height=3.6cm,
+          ybar, bar width=12pt,
+          symbolic x coords={Mean,Median}, xtick=data,
+          enlarge x limits=0.45,
+          ymin=0, ymax=4,
+          ylabel={Time per call [s]},
+          tick label style={font=\scriptsize, /pgf/number format/1000 sep={}}, label style={font=\scriptsize}, legend cell align=left,
+          nodes near coords, nodes near coords style={font=\scriptsize},
+          legend style={font=\scriptsize, at={(0.5,1.03)}, anchor=south, legend columns=1, draw=none},
+          legend image code/.code={\draw[#1] (0cm,-0.1cm) rectangle (0.2cm,0.12cm);},
+        ]
+        \addplot[fill=rsgblue!70, draw=rsgblue!90!black] coordinates {(Mean,3.11) (Median,2.94)};
+        \addplot[fill=rsgorange!70, draw=rsgorange!90!black] coordinates {(Mean,1.36) (Median,1.25)};
+        \legend{AGX Orin, AGX Thor}
+      \end{axis}
+    \end{tikzpicture}
+    \caption{Per-call latency.}
+  \end{subfigure}\hfill
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \begin{tikzpicture}
+      \begin{axis}[
+          width=0.9\linewidth, height=3.0cm,
+          xbar stacked, bar width=12pt,
+          symbolic y coords={AGX Thor}, ytick=data,
+          enlarge y limits=0.6,
+          xmin=0, xmax=1600,
+          xlabel={Mean time per call [ms]},
+          tick label style={font=\scriptsize, /pgf/number format/1000 sep={}}, label style={font=\scriptsize}, legend cell align=left,
+          legend style={font=\scriptsize, at={(0.5,1.05)}, anchor=south, legend columns=1, draw=none},
+          legend image code/.code={\draw[#1] (0cm,-0.1cm) rectangle (0.2cm,0.12cm);},
+        ]
+        \addplot[fill=rsggreen!70, draw=rsggreen!90!black] coordinates {(305,AGX Thor)};
+        \addplot[fill=rsgpurple!70, draw=rsgpurple!90!black] coordinates {(1030,AGX Thor)};
+        \legend{Prompt processing ($\approx$325 tokens), Generation ($\approx$50 tokens)}
+      \end{axis}
+    \end{tikzpicture}
+    \caption{Split of a Thor call.}
+  \end{subfigure}
+  \caption[Runtime of the object-labelling VLM]{Object-labelling VLM (Qwen3.5-4B, prompt P3): (a) time per call on Orin and Thor, (b) split of a Thor call into prompt processing and token generation.}
+  \label{fig:results_runtime_vlm}
+\end{figure}
+
+{\small The pipeline is GPU-bound on Thor. During processing, the GPU was busy about 90\,\% of the time on average, whereas the CPU load stayed at about 40\,\%. Memory use remained at about 24\,GiB, a fraction of the 122\,GiB available. The board drew about 81\,W on average and at most 109\,W, which corresponds to about 17\,J per processed frame, and the GPU temperature did not exceed 63\,$^{\circ}$C\@. Downstream of Phase~1, the update rates were measured on the published topics, so they are output rates rather than internal computation times. Hydra (Section~\ref{subsec:impl_hydra}) published a new scene graph at about 1.4\,Hz, and a processed frame typically appeared in the next graph within about 0.4\,s (median). The Fuser updated its output at only about 0.3\,Hz instead of the configured 1\,Hz. The risk layer thus receives a refreshed scene graph at about 1.4\,Hz, but a fused, risk-annotated view only about every 3 to 4\,s. Overall, the Jetson AGX Thor processes about 4.8\,fps, roughly twice the rate of the Orin, and geometry and object tracking keep pace with this rate, so that each processed frame reaches Hydra within about 0.3\,s on average. Semantic labelling, in contrast, lags considerably on a first visit and catches up only once objects are revisited, which defines the principal runtime limitation discussed in Chapter~\ref{chap:limitations}.\par}
+
+
+
+
+
+
+
+
+
+
+
+
